@@ -1,0 +1,36 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "A Connected Nash-Equilibrium Set Does Not Force Unimodal Best-Response Limit Welfare (Resource Allocation Game on Social Networks)",
+  "description": "Standalone Lean 4.35 + Mathlib formalization proving all 5 main theorems and 3 supporting propositions (8 of 8 compared declarations) unconditionally (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 8 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only): refuting the implication reading of Lee, Livanos, Mehta, and Sundaram's conjecture (arXiv:1808.08260v1, Section 5) inside their model class via an explicit 5-player path game G_B (B >= 1) whose Nash-equilibrium set is path-connected while pessimistic sequential best-response dynamics (under both uniform non-best-responder and uniform all-player mover selection) from any full-support initial law converge with positive probability to two distinct social-welfare atoms 1831/400 and 9/2, violating Khinchin unimodality and producing separated two-peak histograms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "game theory",
+    "Nash equilibrium",
+    "best-response dynamics",
+    "social networks",
+    "unimodality"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1808.08260",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 7 main theorems (C1-C7) and 1 supporting proposition (C0) -- 8 of 8 compared declarations -- unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). Refuting the implication reading of Lee, Livanos, Mehta, and Sundaram (arXiv:1808.08260v1, Section 5) inside their model class, we construct for every B >= 1 a 5-player path resource allocation game G_B whose Nash-equilibrium set is path-connected, while pessimistic sequential best-response dynamics under Protocol P1 (uniform among non-best-responding players) or P2 (uniform among all players) from any full-support initial law yield atoms at two distinct social-welfare values 1831/400 and 9/2 for every measurable extension agreeing with limit welfare where it exists, violating Khinchin unimodality and producing two-peak histograms in all sufficiently fine partitions. Under Protocol P1 at B = 1 with uniform initial proposals, the proved atom lower bounds are 1/640 and 384/390625, and on an open set L the exact P1 terminal law is {A: 3/8, B*: 5/8}. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.GT"]
+  msc2020: ["91A43", "91A10", "91A26"]
+
+sources:
+  - title: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 7 main theorems (C1-C7) and 1 supporting proposition (C0) -- 8 of 8 compared declarations, zero external Lean barriers -- are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Resource Allocation Game on Social Networks: Best Response Dynamics and Convergence"
+    authors:
+      - "Wei-Chun Lee"
+      - "Vasilis Livanos"
+      - "Ruta Mehta"
+      - "Hari Sundaram"
+    id: "arxiv:1808.08260"
+    type: paper
+    location: "https://arxiv.org/abs/1808.08260"
+    relationship: background
+    note: "Open-access preprint arXiv:1808.08260v1 (2018); proves connectedness (Lemma 21, Theorem 22, Corollary 24) and eta-discretized general sequential convergence (Section 3.2, Lemma 12, Theorem 14), and Section 5 conjectures that unimodality of convergence-point welfare histograms is an outcome of connectedness of the Nash-equilibrium set. This formalization works on continuous proposals without invoking the discretized convergence theorem and refutes the implication reading inside the paper's model class for pessimistic sequential best-response dynamics."
+  - title: "Contribution Games in Networks"
+    authors:
+      - "Elliot Anshelevich"
+      - "Martin Hoefer"
+    id: "arxiv:1004.1854"
+    type: paper
+    location: "https://arxiv.org/abs/1004.1854"
+    relationship: background
+    note: "Open-access preprint arXiv:1004.1854v4 (2011); neighboring bilateral network contribution games with minimum-effort interaction rules (Section 4) and best-response convergence (Section 7), cited for context."
+  - title: "Average Case Performance of Replicator Dynamics in Potential Games via Computing Regions of Attraction"
+    authors:
+      - "Ioannis Panageas"
+      - "Georgios Piliouras"
+    id: "arxiv:1403.3885"
+    type: paper
+    location: "https://arxiv.org/abs/1403.3885"
+    relationship: background
+    note: "Open-access preprint arXiv:1403.3885v6 (2016); neighboring attraction-region framework for competing equilibria under uniform initialization, cited for context."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving all 7 main theorems (C1-C7) and 1 supporting proposition (C0) -- 8 of 8 compared declarations in comparator.json -- unconditionally (zero external Lean barriers; ResourceAllocGame/Verify.lean checks axioms on 109 explicitly listed theorems and lemmas in ResourceAllocGame, including all 8 compared declarations; ResourceAllocGame/Sanity.lean provides 8 hypothesis-satisfiability witnesses covering all 8 compared declarations plus positive and negative tests covering all specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and ResourceAllocGame/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in ResourceAllocGame/fidelity.json, while the Lean 4.35.0 kernel (via lake build and ResourceAllocGame/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 8 of 8 compared theorems (C0-C7) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements, all project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus affirmative and negative definition tests), mapping and comparing the formal statements against the companion informal mathematical statements in ResourceAllocGame/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and ResourceAllocGame/Verify.lean covering 109 explicitly listed theorems and lemmas, including all 8 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ResourceAllocGame"
+  theorems:
+    - name: "game_wellPosed_and_bestResponse_char"
+      informal: "Claim C0: well-posedness of utility u, unique realized-vector best response x^i(f) = pessimisticMove i f, best-response characterization, exact uniform Fin 60 mover selection, and full-support uniform initial law."
+    - name: "nashEquilibria_isPathConnected"
+      informal: "Claim C1: for every B >= 1, the Nash-equilibrium set NE of G_B is path-connected in the Euclidean topology."
+    - name: "two_equilibria_distinct_welfare"
+      informal: "Claim C2: explicit Nash equilibria realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5) with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400."
+    - name: "p1_reaches_both_equilibria"
+      informal: "Claim C3: under Protocol P1 and any initial probability law mu, P(tau < infinity and z(tau) = A) >= mu(I_A)/4 and P(tau < infinity and z(tau) = B*) >= mu(I_B)/3, both strictly positive for full-support mu."
+    - name: "p1_uniform_explicit_bounds"
+      informal: "Claim C4: exact formulas for mu_unif(I_A) and mu_unif(I_B), explicit P1 limit-welfare atom lower bounds for all B >= 1, and 1/640 and 384/390625 at B = 1."
+    - name: "p2_absorption_bounds"
+      informal: "Claim C5: under Protocol P2 (uniform mover among all five players), P(z(t) = A for all t >= 3) >= (2/125) mu(I_A) and P(z(t) = B* for all t >= 2) >= (2/25) mu(I_B)."
+    - name: "limitWelfare_not_unimodal_and_two_peaks"
+      informal: "Claim C6: under P1 or P2 with any full-support initial law, any measurable limit welfare W has atoms at 9/2 and 1831/400, fails Khinchin unimodality, and yields two separated peaks in every sufficiently fine interval partition."
+    - name: "p1_exact_law_on_L"
+      informal: "Claim C7: on the open subset L, every P1 trajectory stops within 4 moves with exact conditional terminal law {A: 3/8, B*: 5/8}, and mu_unif(L) = (1/2500)(1 - 1/(2B))(1 - 4/(5B))."

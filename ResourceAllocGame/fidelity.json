@@ -1,0 +1,546 @@
+{
+  "schema_version": 2,
+  "target": "ResourceAllocGame",
+  "spec_module": "Challenge",
+  "spec_sha256": "834ce82e5d8a55f10ceef0ad1aecab73c01f391e0daf1b9fe957a0cb1d516dcd",
+  "sources_sha256": "a1285dbb09b1fa15dca428050846bc7c0ee8a3dc23231047c2b7feadecf262de",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "econ-finance",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 109,
+    "specification_definitions": 29,
+    "compared_theorems": 8,
+    "supporting": 0,
+    "note": "axiom_reports counts 109 explicitly listed library theorems and lemmas in ResourceAllocGame/Verify.lean, including all 8 compared theorems. Here scope.supporting tracks non-compared supporting ledger entries outside comparator.json (recorded as 0) rather than the is_main split inside claims (the 8 compared claims comprise 7 main and 1 supporting)."
+  },
+  "claims": [
+    {
+      "claim_id": "C0",
+      "informal_statement": "For every $B \\ge 1$ in $G_B$, the utility $u$ is non-negative, strictly increasing, concave, and $C^1$ on $[0, \\infty)$ (with $u(0) = 0$ and strict concavity on $[0, 1]$); for every $f \\in F$ and every player $i$, the realized-vector maximizer $x^i(f)$ exists, is unique, and equals `pessimisticMove i f`, and player $i$ is at a best response at $f$ if and only if $(f^*_{ij})_{j \\in N_i} = x^i(f)$; moreover, the `Fin 60` selector induces the exact uniform distribution on every nonempty subset of players, and $\\mu_{\\mathrm{unif}}$ is a full-support probability measure on $F$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "lean_statement_sha256": "4e91b11f6eccd424fabaf9e18ec6ffa7a708c88e548f2e425e7c2d357c535df5",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous"
+    },
+    {
+      "claim_id": "C1",
+      "informal_statement": "Claim C1: for every B >= 1, the Nash-equilibrium set NE of G_B is path-connected in the Euclidean topology.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.nashEquilibria_isPathConnected",
+      "lean_statement_sha256": "bab15a7c84b1619d61333d12d7c4be7a5c6f6be34417947088008c5d0ad1c438",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Claim C2: explicit Nash equilibria realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5) with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.two_equilibria_distinct_welfare",
+      "lean_statement_sha256": "54ade55d6db10c3f8da5ddd8c1a6220e86ef0c29ea530947b6cfa78a718e7ef8",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Claim C3: under Protocol P1 and any initial probability law mu, P(tau < infinity and z(tau) = A) >= mu(I_A)/4 and P(tau < infinity and z(tau) = B*) >= mu(I_B)/3, both strictly positive for full-support mu.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.p1_reaches_both_equilibria",
+      "lean_statement_sha256": "6f3e8fd8e9b77a1c3a395350e88f878bb2bd930b99717d9240788e6ba80990cb",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.p1_reaches_both_equilibria_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "Claim C4: exact formulas for mu_unif(I_A) and mu_unif(I_B), explicit P1 limit-welfare atom lower bounds for all B >= 1, and 1/640 and 384/390625 at B = 1.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "lean_statement_sha256": "75ab9d359b66aa5f8b284edbc874d98f23ec046ce0d6985a353683af0e547c8b",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "Claim C5: under Protocol P2 (uniform mover among all five players), P(z(t) = A for all t >= 3) >= (2/125) mu(I_A) and P(z(t) = B* for all t >= 2) >= (2/25) mu(I_B).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.p2_absorption_bounds",
+      "lean_statement_sha256": "d14422bf8686ab382411844a27f8a16db9184e53539b917920c87b62a428298f",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.p2_absorption_bounds_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "Claim C6: under P1 or P2 with any full-support initial law, any measurable limit welfare W has atoms at 9/2 and 1831/400, fails Khinchin unimodality, and yields two separated peaks in every sufficiently fine interval partition.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+      "lean_statement_sha256": "be4c586e03de7408e1fc0456f5bb001efb006bda4cfc386dc6cdd0a5ac981a0c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.limitWelfare_not_unimodal_and_two_peaks_nonvacuous"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "Claim C7: on the open subset L, every P1 trajectory stops within 4 moves with exact conditional terminal law {A: 3/8, B*: 5/8}, and mu_unif(L) = (1/2500)(1 - 1/(2B))(1 - 4/(5B)).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ResourceAllocGame.p1_exact_law_on_L",
+      "lean_statement_sha256": "73da88ca2cc005020597e2a19eb0decd40ce6a48f16040df81f1a3cebe529b4e",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ResourceAllocGame.IsUnimodal",
+      "kind": "junk_value_api",
+      "justification": "For each protocol the product of two probabilities has mass one. AEMeasurable W ensures its pushforward has mass one too. Thus every Iic x has mass at most one, so ENNReal.toReal never encounters infinity in C6."
+    },
+    {
+      "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "kind": "division_operator",
+      "justification": "The factor 60 is positive and finite. The premise i ∈ S forces 1 ≤ S.card ≤ 5, so its cast into ENNReal is positive and finite before inversion."
+    },
+    {
+      "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "kind": "nat_truncating_sub",
+      "justification": "The derivative argument x has type ℝ. Thus 2 − x is real subtraction, and the active x ≤ 1 branch gives a value at least one."
+    },
+    {
+      "declaration": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+      "kind": "division_operator",
+      "justification": "Both protocol clauses identify real atoms using positive denominators 2 and 400. Their separation is 31/400, so the two singletons are distinct."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1CoinMeasure",
+      "kind": "division_operator",
+      "justification": "The inverse of the finite positive ENNReal 60 assigns mass 1/60 to each of sixty points. Each factor of the infinite product is a probability."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+      "kind": "division_operator",
+      "justification": "The terminal probabilities divide by 8, the region coefficient by 2500. Both variable real denominators 2B and 5B are positive by B ≥ 1."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+      "kind": "nat_truncating_sub",
+      "justification": "The L mass uses real differences before ofReal. The factors 1 − 1/(2B) and 1 − 4/(5B) are at least 1/2 and 1/5. Neither natural subtraction nor clipping occurs."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_reaches_both_equilibria",
+      "kind": "division_operator",
+      "justification": "The real coefficients 1/4 and 1/3 have positive denominators and survive ofReal unchanged. They multiply region masses even if one mass is zero."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "kind": "division_operator",
+      "justification": "All constant denominators 16, 15625, 64, 400, 2, 640 and 390625 are positive real numbers. B ≥ 1 gives 2B ≥ 2 and 5B ≥ 5, including at the specialization B = 1."
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "Each subtraction occurs in ℝ. For B ≥ 1 the complements of 1/(2B), 4/(5B) and 2/(5B) are bounded below by 1/2, 1/5 and 3/5 respectively before conversion to ENNReal."
+    },
+    {
+      "declaration": "ResourceAllocGame.p2CoinMeasure",
+      "kind": "division_operator",
+      "justification": "The finite positive ENNReal 5 has reciprocal 1/5. Counting five players with this factor gives unit mass at each time."
+    },
+    {
+      "declaration": "ResourceAllocGame.p2_absorption_bounds",
+      "kind": "division_operator",
+      "justification": "Both 2/125 and 2/25 are positive real fractions with nonzero denominators. Their conversions retain exactly the masses of two length-three and two length-two player prefixes respectively."
+    },
+    {
+      "declaration": "ResourceAllocGame.pessimisticMove",
+      "kind": "division_operator",
+      "justification": "The three interior target splits use denominators 5, 2 and 5 in ℝ. Their respective pairs sum to one, independently of the caps."
+    },
+    {
+      "declaration": "ResourceAllocGame.pessimisticMove",
+      "kind": "nat_truncating_sub",
+      "justification": "Every residual 1 − offer is real. A leaf offer above one can make it negative. The explicit maximum with a positive target share then selects that share. No subtraction is truncated."
+    },
+    {
+      "declaration": "ResourceAllocGame.pickFromNonempty",
+      "kind": "modulo_operator",
+      "justification": "Only the branch with proof 0 < S.card forms the natural remainder. Nat.mod_lt bounds its rank. Since each size 1 through 5 divides 60, all ranks have equally many preimages."
+    },
+    {
+      "declaration": "ResourceAllocGame.playerUtil",
+      "kind": "division_operator",
+      "justification": "The interior real weights have positive denominators 5, 2 and 15. Each pair sums to one and each leaf uses an undivided utility."
+    },
+    {
+      "declaration": "ResourceAllocGame.profileA",
+      "kind": "division_operator",
+      "justification": "Real denominators 5 and 2 give the stated two fifth-based shares and two halves. No component is rounded to zero."
+    },
+    {
+      "declaration": "ResourceAllocGame.profileB",
+      "kind": "division_operator",
+      "justification": "All four components divide positive real numerators by 5. In particular 3/5 and 2/5 retain their strict ordering."
+    },
+    {
+      "declaration": "ResourceAllocGame.setIA",
+      "kind": "division_operator",
+      "justification": "The cutoffs 1/2 and 4/5 divide in ℝ by positive 2 and 5. Each strict comparison therefore excludes its specified boundary."
+    },
+    {
+      "declaration": "ResourceAllocGame.setIB",
+      "kind": "division_operator",
+      "justification": "The cutoffs 1/5, 3/5, 4/5 and 2/5 use the same positive real denominator. Their order and the two directions of the straddling inequalities are preserved."
+    },
+    {
+      "declaration": "ResourceAllocGame.setL",
+      "kind": "division_operator",
+      "justification": "The thresholds on the six real coordinates use only positive denominators 2 and 5. The central thresholds sum to 4/5, leaving room for strict inequalities."
+    },
+    {
+      "declaration": "ResourceAllocGame.two_equilibria_distinct_welfare",
+      "kind": "division_operator",
+      "justification": "Welfare values and gap divide in ℝ by 400 and 2. Rewriting 9/2 as 1800/400 gives the asserted positive difference 31/400."
+    },
+    {
+      "declaration": "ResourceAllocGame.uniformInitLaw",
+      "kind": "division_operator",
+      "justification": "Real 1/2 is positive with denominator 2. For B ≥ 1, both ofReal B and ofReal (1/2) are finite and nonzero, so the ENNReal inverses normalize interval length and triangle area. No probability assertion uses B ≤ 0."
+    },
+    {
+      "declaration": "ResourceAllocGame.util",
+      "kind": "division_operator",
+      "justification": "Both the quadratic coefficient and linear offset divide by the positive real 2. The branch values coincide at 3/2 when x = 1."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ResourceAllocGame.CappedByNeighbors",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For each directed offer the upper bound is the reverse offer at the fixed original profile. C0 separately holds rivals fixed and imposes feasibility, so the capped block ranges over all attainable realizations."
+    },
+    {
+      "decl": "ResourceAllocGame.HasFullSupportOn",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1 and Section 5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The complement is null and every nonempty relative open set has positive mass. This admits singular full-support laws. Normalization comes from the probability hypothesis or C0."
+    },
+    {
+      "decl": "ResourceAllocGame.IsBestResponse",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The weak payoff comparison ranges over every feasible unilateral deviation. A player may already maximize with excess proposals. No pessimistic tie rule enters this test."
+    },
+    {
+      "decl": "ResourceAllocGame.IsIntervalPartition",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Order convexity, disjointness, coverage and the pointwise diameter bound express interval bins. Removing an optional empty set from each family preserves every hypothesis of the universal sequence assertion. The comparison uses masses, with no density normalization."
+    },
+    {
+      "decl": "ResourceAllocGame.IsUnimodal",
+      "discipline": "econ-finance",
+      "canonical_reference": "Khinchin (1938), unimodality of a distribution function.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "On probability laws the real mass of each closed left ray is the CDF. The two open half-lines allow a jump at the mode. C6 uses finite pushforwards only."
+    },
+    {
+      "decl": "ResourceAllocGame.Profile",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [
+        "5-player path game"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "Eight directed edge coordinates grouped by owner encode the complete strategy space before imposing budgets. Nonedges contribute no choices and unspent endowment is implicit."
+    },
+    {
+      "decl": "ResourceAllocGame.SameOtherPlayers",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each branch fixes both coordinates of every other interior player and each other leaf. The chosen block alone is free, including the option of no change."
+    },
+    {
+      "decl": "ResourceAllocGame.clampPlayer",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Taking minima in one outgoing block preserves each realized edge and weakly reduces spending. This gives a feasible representative of the same payoff for every feasible input."
+    },
+    {
+      "decl": "ResourceAllocGame.feasibleSet",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [
+        "endowments (B, 1, 1, 1, B)"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The two equal leaf budgets bound single offers and three unit budgets bound sums of pairs. All boundaries and slack are included. Every compared statement requires real B ≥ 1."
+    },
+    {
+      "decl": "ResourceAllocGame.nashEquilibria",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2 and Corollary 24",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The full feasible set of simultaneous best responses includes unmatched offers. The product topology gives ordinary Euclidean paths in eight coordinates."
+    },
+    {
+      "decl": "ResourceAllocGame.nonBRPlayers",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "On feasible profiles, negating the maximum condition selects precisely those with a profitable deviation. Infeasible inputs fail all five feasibility tests and cannot count as stopped."
+    },
+    {
+      "decl": "ResourceAllocGame.p1CoinMeasure",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3",
+      "restrictions": [
+        "uniform mover among non-best-responding players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "Independent draws from normalized counting measure give a fresh uniform rank at every step after reduction modulo the current eligible count."
+    },
+    {
+      "decl": "ResourceAllocGame.p1Step",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3",
+      "restrictions": [
+        "uniform mover among non-best-responding players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "An empty eligible set makes the transition the identity. Otherwise the selected player alone takes the pessimistic optimizer. This specifies a random choice among the permitted movers."
+    },
+    {
+      "decl": "ResourceAllocGame.p1Trajectory",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3",
+      "restrictions": [
+        "uniform mover among non-best-responding players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The initial state is at time zero and one fresh coin advances each step. The absorbing extension preserves the first stopping value. No fairness condition on individual streams enters C7."
+    },
+    {
+      "decl": "ResourceAllocGame.p2CoinMeasure",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3 and Section 5",
+      "restrictions": [
+        "uniform mover among all five players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The five-point counting law assigns each player probability 1/5 independently at each round. Products with the initial law make the schedule independent of initial proposals."
+    },
+    {
+      "decl": "ResourceAllocGame.p2Trajectory",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3 and Section 5",
+      "restrictions": [
+        "uniform mover among all five players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "This variant allows a current best responder to trim slack. It can change proposals at equilibrium. C5 asks for persistent realizations, and C6 concerns welfare. Neither requires the sequential convergence theorem."
+    },
+    {
+      "decl": "ResourceAllocGame.pessimisticMove",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.2",
+      "restrictions": [
+        "pessimistic best-response update"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "Leaves can match every incoming offer since B ≥ 1. Interior players take both caps if affordable, otherwise they clip the optimal left share to the feasible interval and spend the balance on the right. This implements the disclosed tie rule."
+    },
+    {
+      "decl": "ResourceAllocGame.pickFromNonempty",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Sections 2–3",
+      "restrictions": [
+        "uniform mover among non-best-responding players"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The ordered enumeration is bijective on ranks and each possible positive size divides sixty. The empty option is separate. The finite coin introduces no approximation."
+    },
+    {
+      "decl": "ResourceAllocGame.playerUtil",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [
+        "weights w_{12} = 1, (w_{21}, w_{23}) = (3/5, 2/5), (w_{32}, w_{34}) = (1/2, 1/2), (w_{43}, w_{45}) = (8/15, 7/15), w_{54} = 1"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The incident weights in vertex order are 1, (3/5,2/5), (1/2,1/2), (8/15,7/15), 1. Each multiplies utility of the correct mutual minimum."
+    },
+    {
+      "decl": "ResourceAllocGame.profileA",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A is a chosen realized target with edges (4/5,1/5,1/2,1/2). Matched offers satisfy all three interior budgets with sums 1, 7/10, 1."
+    },
+    {
+      "decl": "ResourceAllocGame.profileB",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "B* fixes edges (4/5,1/5,3/5,2/5). The three matched interior sums are 1, 4/5, 1. Its last two links distinguish it from A for every endowment."
+    },
+    {
+      "decl": "ResourceAllocGame.realizedProfile",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The four minima pair 12 with 21, 23 with 32, 34 with 43 and 45 with 54. Both endpoints therefore value the same quantity on their shared edge."
+    },
+    {
+      "decl": "ResourceAllocGame.setIA",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Within F the offers 23, 43 and 54 exceed 1/2, player 3 has positive slack and offer 12 exceeds 4/5. These strict cuts define a sufficient starting region, with no claim of necessity."
+    },
+    {
+      "decl": "ResourceAllocGame.setIB",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Offers 32 and 34 exceed 1/5 and 3/5 respectively. Offers 21 and 12 straddle 4/5 in that order, and 45 and 54 straddle 2/5. All six inequalities are strict inside F."
+    },
+    {
+      "decl": "ResourceAllocGame.setL",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Offers 23 and 54 exceed 1/2, 32 exceeds 1/5, 34 exceeds 3/5, and 43 and 12 exceed 4/5. Feasibility allows a tight central budget. The exact law is local to this region."
+    },
+    {
+      "decl": "ResourceAllocGame.simplex2",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [
+        "two-dimensional unit simplex"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "The closed triangle permits every nonnegative pair spending at most one unit, including zero expenditure and the full budget edge."
+    },
+    {
+      "decl": "ResourceAllocGame.socialWelfare",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Summing the five individual payoffs counts each directed valuation once. The resulting total depends only on realized edges, without taking a mean or dividing by an optimum."
+    },
+    {
+      "decl": "ResourceAllocGame.uniformInitLaw",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1 and Section 5",
+      "restrictions": [
+        "independent players, each uniform on her feasible strategy set"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "The two leaf intervals have length B and each triangular factor has area 1/2. The product normalizes each separately, retaining dependence within each pair. General initial laws remain available in C3, C5 and C6."
+    },
+    {
+      "decl": "ResourceAllocGame.util",
+      "discipline": "econ-finance",
+      "canonical_reference": "Lee, Livanos, Mehta, and Sundaram (2018), arXiv:1808.08260v1, Section 2.1",
+      "restrictions": [
+        "common piecewise quadratic-linear utility"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "The common quadratic branch on [0,1] has positive decreasing slope and joins a line of slope one. Negative arguments of the total real function are outside feasible play."
+    }
+  ]
+}

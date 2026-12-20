@@ -1,0 +1,470 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.CappedByNeighbors",
+      "type": "Fin 5 → ResourceAllocGame.Profile → ResourceAllocGame.Profile → Prop",
+      "value": "fun (i : Fin 5) (f f' : ResourceAllocGame.Profile) =>\n  match i with\n  | ⟨0, isLt⟩ => f'.1 ≤ f.2.1.1\n  | ⟨1, isLt⟩ => f'.2.1.1 ≤ f.1 ∧ f'.2.1.2 ≤ f.2.2.1.1\n  | ⟨2, isLt⟩ => f'.2.2.1.1 ≤ f.2.1.2 ∧ f'.2.2.1.2 ≤ f.2.2.2.1.1\n  | ⟨3, isLt⟩ => f'.2.2.2.1.1 ≤ f.2.2.1.2 ∧ f'.2.2.2.1.2 ≤ f.2.2.2.2\n  | ⟨4, isLt⟩ => f'.2.2.2.2 ≤ f.2.2.2.1.2"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.HasFullSupportOn",
+      "type": "ℝ → MeasureTheory.Measure ResourceAllocGame.Profile → Prop",
+      "value": "fun (B : ℝ) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) =>\n  μ (ResourceAllocGame.feasibleSet B)ᶜ = 0 ∧\n    ∀ (U : Set ResourceAllocGame.Profile),\n      IsOpen U → (U ∩ ResourceAllocGame.feasibleSet B).Nonempty → 0 < μ (U ∩ ResourceAllocGame.feasibleSet B)",
+      "value_typed": "fun (B : ℝ) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) =>\n  (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.feasibleSet B)ᶜ = 0 ∧\n    ∀ (U : Set ResourceAllocGame.Profile),\n      IsOpen U →\n        (U ∩ ResourceAllocGame.feasibleSet B).Nonempty →\n          0 < (μ : Set ResourceAllocGame.Profile → ENNReal) (U ∩ ResourceAllocGame.feasibleSet B)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.IsBestResponse",
+      "type": "ℝ → Fin 5 → ResourceAllocGame.Profile → Prop",
+      "value": "fun (B : ℝ) (i : Fin 5) (f : ResourceAllocGame.Profile) =>\n  f ∈ ResourceAllocGame.feasibleSet B ∧\n    ∀ f' ∈ ResourceAllocGame.feasibleSet B,\n      ResourceAllocGame.SameOtherPlayers i f f' → ResourceAllocGame.playerUtil i f' ≤ ResourceAllocGame.playerUtil i f"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.IsIntervalPartition",
+      "type": "Set (Set ℝ) → ℝ → Prop",
+      "value": "fun (P : Set (Set ℝ)) (δ : ℝ) =>\n  (∀ C ∈ P, C.OrdConnected) ∧ P.PairwiseDisjoint id ∧ ⋃₀ P = Set.univ ∧ ∀ C ∈ P, ∀ x ∈ C, ∀ y ∈ C, |x - y| ≤ δ"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.IsUnimodal",
+      "type": "MeasureTheory.Measure ℝ → Prop",
+      "value": "fun (ν : MeasureTheory.Measure ℝ) =>\n  ∃ (m : ℝ),\n    (ConvexOn ℝ (Set.Iio m) fun (x : ℝ) => (ν (Set.Iic x)).toReal) ∧\n      ConcaveOn ℝ (Set.Ioi m) fun (x : ℝ) => (ν (Set.Iic x)).toReal",
+      "value_typed": "fun (ν : MeasureTheory.Measure ℝ) =>\n  ∃ (m : ℝ),\n    (ConvexOn ℝ (Set.Iio m) fun (x : ℝ) => ((ν : Set ℝ → ENNReal) (Set.Iic x)).toReal) ∧\n      ConcaveOn ℝ (Set.Ioi m) fun (x : ℝ) => ((ν : Set ℝ → ENNReal) (Set.Iic x)).toReal"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.Profile",
+      "type": "Type",
+      "value": "ℝ × (ℝ × ℝ) × (ℝ × ℝ) × (ℝ × ℝ) × ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.SameOtherPlayers",
+      "type": "Fin 5 → ResourceAllocGame.Profile → ResourceAllocGame.Profile → Prop",
+      "value": "fun (i : Fin 5) (f f' : ResourceAllocGame.Profile) =>\n  match i with\n  | ⟨0, isLt⟩ => f'.2 = f.2\n  | ⟨1, isLt⟩ => f'.1 = f.1 ∧ f'.2.2 = f.2.2\n  | ⟨2, isLt⟩ => f'.1 = f.1 ∧ f'.2.1 = f.2.1 ∧ f'.2.2.2 = f.2.2.2\n  | ⟨3, isLt⟩ => f'.1 = f.1 ∧ f'.2.1 = f.2.1 ∧ f'.2.2.1 = f.2.2.1 ∧ f'.2.2.2.2 = f.2.2.2.2\n  | ⟨4, isLt⟩ => f'.1 = f.1 ∧ f'.2.1 = f.2.1 ∧ f'.2.2.1 = f.2.2.1 ∧ f'.2.2.2.1 = f.2.2.2.1"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.clampPlayer",
+      "type": "Fin 5 → ResourceAllocGame.Profile → ResourceAllocGame.Profile",
+      "value": "fun (i : Fin 5) (f : ResourceAllocGame.Profile) =>\n  match i with\n  | ⟨0, isLt⟩ => (min f.1 f.2.1.1, f.2)\n  | ⟨1, isLt⟩ => (f.1, (min f.2.1.1 f.1, min f.2.1.2 f.2.2.1.1), f.2.2)\n  | ⟨2, isLt⟩ => (f.1, f.2.1, (min f.2.2.1.1 f.2.1.2, min f.2.2.1.2 f.2.2.2.1.1), f.2.2.2)\n  | ⟨3, isLt⟩ => (f.1, f.2.1, f.2.2.1, (min f.2.2.2.1.1 f.2.2.1.2, min f.2.2.2.1.2 f.2.2.2.2), f.2.2.2.2)\n  | ⟨4, isLt⟩ => (f.1, f.2.1, f.2.2.1, f.2.2.2.1, min f.2.2.2.2 f.2.2.2.1.2)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.feasibleSet",
+      "type": "ℝ → Set ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  Set.Icc 0 B ×ˢ ResourceAllocGame.simplex2 ×ˢ ResourceAllocGame.simplex2 ×ˢ ResourceAllocGame.simplex2 ×ˢ Set.Icc 0 B"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.nashEquilibria",
+      "type": "ℝ → Set ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  {f : ResourceAllocGame.Profile |\n    f ∈ ResourceAllocGame.feasibleSet B ∧ ∀ (i : Fin 5), ResourceAllocGame.IsBestResponse B i f}"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.nonBRPlayers",
+      "type": "ℝ → ResourceAllocGame.Profile → Finset (Fin 5)",
+      "value": "fun (B : ℝ) (f : ResourceAllocGame.Profile) => {i : Fin 5 | ¬ResourceAllocGame.IsBestResponse B i f}"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.p1CoinMeasure.eq_1",
+          "statement": "ResourceAllocGame.p1CoinMeasure = MeasureTheory.Measure.infinitePi fun (x : ℕ) => 60⁻¹ • MeasureTheory.Measure.count"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.p1CoinMeasure",
+      "type": "MeasureTheory.Measure (ℕ → Fin 60)",
+      "value": "MeasureTheory.Measure.infinitePi fun (x : ℕ) => 60⁻¹ • MeasureTheory.Measure.count"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.p1Step",
+      "type": "ℝ → ResourceAllocGame.Profile → Fin 60 → ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) (f : ResourceAllocGame.Profile) (k : Fin 60) =>\n  match ResourceAllocGame.pickFromNonempty (ResourceAllocGame.nonBRPlayers B f) k with\n  | none => f\n  | some i => ResourceAllocGame.pessimisticMove i f"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.p1Trajectory.eq_1",
+          "statement": "∀ (B : ℝ) (f₀ : ResourceAllocGame.Profile) (ω : ℕ → Fin 60), ResourceAllocGame.p1Trajectory B f₀ ω 0 = f₀"
+        },
+        {
+          "name": "ResourceAllocGame.p1Trajectory.eq_2",
+          "statement": "∀ (B : ℝ) (f₀ : ResourceAllocGame.Profile) (ω : ℕ → Fin 60) (t : ℕ), ResourceAllocGame.p1Trajectory B f₀ ω t.succ = ResourceAllocGame.p1Step B (ResourceAllocGame.p1Trajectory B f₀ ω t) (ω t)"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.p1Trajectory",
+      "type": "ℝ → ResourceAllocGame.Profile → (ℕ → Fin 60) → ℕ → ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) (f₀ : ResourceAllocGame.Profile) (ω : ℕ → Fin 60) (x : ℕ) =>\n  Nat.brecOn x (ResourceAllocGame.p1Trajectory._f B f₀ ω)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.p2CoinMeasure",
+      "type": "MeasureTheory.Measure (ℕ → Fin 5)",
+      "value": "MeasureTheory.Measure.infinitePi fun (x : ℕ) => 5⁻¹ • MeasureTheory.Measure.count"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.p2Trajectory.eq_1",
+          "statement": "∀ (f₀ : ResourceAllocGame.Profile) (σ : ℕ → Fin 5), ResourceAllocGame.p2Trajectory f₀ σ 0 = f₀"
+        },
+        {
+          "name": "ResourceAllocGame.p2Trajectory.eq_2",
+          "statement": "∀ (f₀ : ResourceAllocGame.Profile) (σ : ℕ → Fin 5) (t : ℕ), ResourceAllocGame.p2Trajectory f₀ σ t.succ = ResourceAllocGame.pessimisticMove (σ t) (ResourceAllocGame.p2Trajectory f₀ σ t)"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.p2Trajectory",
+      "type": "ResourceAllocGame.Profile → (ℕ → Fin 5) → ℕ → ResourceAllocGame.Profile",
+      "value": "fun (f₀ : ResourceAllocGame.Profile) (σ : ℕ → Fin 5) (x : ℕ) => Nat.brecOn x (ResourceAllocGame.p2Trajectory._f f₀ σ)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.pessimisticMove",
+      "type": "Fin 5 → ResourceAllocGame.Profile → ResourceAllocGame.Profile",
+      "value": "fun (i : Fin 5) (f : ResourceAllocGame.Profile) =>\n  match i with\n  | ⟨0, isLt⟩ => (f.2.1.1, f.2)\n  | ⟨1, isLt⟩ => (f.1, (min f.1 (max (4 / 5) (1 - f.2.2.1.1)), min f.2.2.1.1 (max (1 / 5) (1 - f.1))), f.2.2)\n  | ⟨2, isLt⟩ =>\n    (f.1, f.2.1, (min f.2.1.2 (max (1 / 2) (1 - f.2.2.2.1.1)), min f.2.2.2.1.1 (max (1 / 2) (1 - f.2.1.2))), f.2.2.2)\n  | ⟨3, isLt⟩ =>\n    (f.1, f.2.1, f.2.2.1, (min f.2.2.1.2 (max (3 / 5) (1 - f.2.2.2.2)), min f.2.2.2.2 (max (2 / 5) (1 - f.2.2.1.2))),\n      f.2.2.2.2)\n  | ⟨4, isLt⟩ => (f.1, f.2.1, f.2.2.1, f.2.2.2.1, f.2.2.2.1.2)"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.pickFromNonempty.eq_1",
+          "statement": "∀ (S : Finset (Fin 5)) (k : Fin 60), ResourceAllocGame.pickFromNonempty S k = if h : 0 < S.card then some ((S.orderEmbOfFin ⋯ : Fin S.card → Fin 5) ⟨(↑k : ℕ) % S.card, ⋯⟩) else none"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.pickFromNonempty",
+      "type": "Finset (Fin 5) → Fin 60 → Option (Fin 5)",
+      "value": "fun (S : Finset (Fin 5)) (k : Fin 60) => if h : 0 < S.card then some ((S.orderEmbOfFin ⋯) ⟨↑k % S.card, ⋯⟩) else none",
+      "value_typed": "fun (S : Finset (Fin 5)) (k : Fin 60) =>\n  if h : 0 < S.card then some ((S.orderEmbOfFin ⋯ : Fin S.card → Fin 5) ⟨(↑k : ℕ) % S.card, ⋯⟩) else none"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.playerUtil.eq_1",
+          "statement": "∀ (f : ResourceAllocGame.Profile) (isLt : 0 < 5), ResourceAllocGame.playerUtil ⟨0, isLt⟩ f = ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).1"
+        },
+        {
+          "name": "ResourceAllocGame.playerUtil.eq_2",
+          "statement": "∀ (f : ResourceAllocGame.Profile) (isLt : 1 < 5), ResourceAllocGame.playerUtil ⟨1, isLt⟩ f = 3 / 5 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).1 + 2 / 5 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.1"
+        },
+        {
+          "name": "ResourceAllocGame.playerUtil.eq_3",
+          "statement": "∀ (f : ResourceAllocGame.Profile) (isLt : 2 < 5), ResourceAllocGame.playerUtil ⟨2, isLt⟩ f = 1 / 2 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.1 + 1 / 2 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.2.1"
+        },
+        {
+          "name": "ResourceAllocGame.playerUtil.eq_4",
+          "statement": "∀ (f : ResourceAllocGame.Profile) (isLt : 3 < 5), ResourceAllocGame.playerUtil ⟨3, isLt⟩ f = 8 / 15 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.2.1 + 7 / 15 * ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.2.2"
+        },
+        {
+          "name": "ResourceAllocGame.playerUtil.eq_5",
+          "statement": "∀ (f : ResourceAllocGame.Profile) (isLt : 4 < 5), ResourceAllocGame.playerUtil ⟨4, isLt⟩ f = ResourceAllocGame.util (ResourceAllocGame.realizedProfile f).2.2.2"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.playerUtil",
+      "type": "Fin 5 → ResourceAllocGame.Profile → ℝ",
+      "value": "fun (i : Fin 5) (f : ResourceAllocGame.Profile) =>\n  have z := ResourceAllocGame.realizedProfile f;\n  match i with\n  | ⟨0, isLt⟩ => ResourceAllocGame.util z.1\n  | ⟨1, isLt⟩ => 3 / 5 * ResourceAllocGame.util z.1 + 2 / 5 * ResourceAllocGame.util z.2.1\n  | ⟨2, isLt⟩ => 1 / 2 * ResourceAllocGame.util z.2.1 + 1 / 2 * ResourceAllocGame.util z.2.2.1\n  | ⟨3, isLt⟩ => 8 / 15 * ResourceAllocGame.util z.2.2.1 + 7 / 15 * ResourceAllocGame.util z.2.2.2\n  | ⟨4, isLt⟩ => ResourceAllocGame.util z.2.2.2"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.profileA.eq_1",
+          "statement": "ResourceAllocGame.profileA = (4 / 5, 1 / 5, 1 / 2, 1 / 2)"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.profileA",
+      "type": "ℝ × ℝ × ℝ × ℝ",
+      "value": "(4 / 5, 1 / 5, 1 / 2, 1 / 2)"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.profileB.eq_1",
+          "statement": "ResourceAllocGame.profileB = (4 / 5, 1 / 5, 3 / 5, 2 / 5)"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.profileB",
+      "type": "ℝ × ℝ × ℝ × ℝ",
+      "value": "(4 / 5, 1 / 5, 3 / 5, 2 / 5)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.realizedProfile",
+      "type": "ResourceAllocGame.Profile → ℝ × ℝ × ℝ × ℝ",
+      "value": "fun (f : ResourceAllocGame.Profile) =>\n  (min f.1 f.2.1.1, min f.2.1.2 f.2.2.1.1, min f.2.2.1.2 f.2.2.2.1.1, min f.2.2.2.1.2 f.2.2.2.2)"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.setIA",
+      "type": "ℝ → Set ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  {f : ResourceAllocGame.Profile |\n    f ∈ ResourceAllocGame.feasibleSet B ∧\n      1 / 2 < f.2.1.2 ∧ 1 / 2 < f.2.2.2.1.1 ∧ f.2.2.1.1 + f.2.2.1.2 < 1 ∧ 1 / 2 < f.2.2.2.2 ∧ 4 / 5 < f.1}"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.setIB",
+      "type": "ℝ → Set ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  {f : ResourceAllocGame.Profile |\n    f ∈ ResourceAllocGame.feasibleSet B ∧\n      1 / 5 < f.2.2.1.1 ∧ 3 / 5 < f.2.2.1.2 ∧ f.2.1.1 < 4 / 5 ∧ 4 / 5 < f.1 ∧ f.2.2.2.1.2 < 2 / 5 ∧ 2 / 5 < f.2.2.2.2}"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.setL",
+      "type": "ℝ → Set ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  {f : ResourceAllocGame.Profile |\n    f ∈ ResourceAllocGame.feasibleSet B ∧\n      1 / 2 < f.2.1.2 ∧ 1 / 5 < f.2.2.1.1 ∧ 3 / 5 < f.2.2.1.2 ∧ 4 / 5 < f.2.2.2.1.1 ∧ 4 / 5 < f.1 ∧ 1 / 2 < f.2.2.2.2}"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.simplex2",
+      "type": "Set (ℝ × ℝ)",
+      "value": "{p : ℝ × ℝ | 0 ≤ p.1 ∧ 0 ≤ p.2 ∧ p.1 + p.2 ≤ 1}"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.socialWelfare",
+      "type": "ResourceAllocGame.Profile → ℝ",
+      "value": "fun (f : ResourceAllocGame.Profile) => ∑ i : Fin 5, ResourceAllocGame.playerUtil i f"
+    },
+    {
+      "kind": "def",
+      "name": "ResourceAllocGame.uniformInitLaw",
+      "type": "ℝ → MeasureTheory.Measure ResourceAllocGame.Profile",
+      "value": "fun (B : ℝ) =>\n  have leaf := (ENNReal.ofReal B)⁻¹ • MeasureTheory.volume.restrict (Set.Icc 0 B);\n  have mid :=\n    (ENNReal.ofReal (1 / 2))⁻¹ • (MeasureTheory.volume.prod MeasureTheory.volume).restrict ResourceAllocGame.simplex2;\n  leaf.prod (mid.prod (mid.prod (mid.prod leaf)))"
+    },
+    {
+      "equations": [
+        {
+          "name": "ResourceAllocGame.util.eq_1",
+          "statement": "∀ (x : ℝ), ResourceAllocGame.util x = if x ≤ 1 then 2 * x - x ^ 2 / 2 else x + 1 / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "ResourceAllocGame.util",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => if x ≤ 1 then 2 * x - x ^ 2 / 2 else x + 1 / 2"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ResourceAllocGame.IsUnimodal",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p1CoinMeasure",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_reaches_both_equilibria",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p2CoinMeasure",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.p2_absorption_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.pessimisticMove",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.pickFromNonempty",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.playerUtil",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.profileA",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.profileB",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.setIA",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.setIB",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.setL",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.two_equilibria_distinct_welfare",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.uniformInitLaw",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ResourceAllocGame.util",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal"
+      ],
+      "name": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "statement": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.util 0 = 0 ∧ (∀ (x : ℝ), 0 ≤ x → 0 ≤ ResourceAllocGame.util x) ∧ StrictMonoOn ResourceAllocGame.util (Set.Ici 0) ∧ ConcaveOn ℝ (Set.Ici 0) ResourceAllocGame.util ∧ StrictConcaveOn ℝ (Set.Icc 0 1) ResourceAllocGame.util ∧ ∀ (x : ℝ), HasDerivAt ResourceAllocGame.util (if x ≤ 1 then 2 - x else 1) x) ∧ (∀ f ∈ ResourceAllocGame.feasibleSet B, ∀ (i : Fin 5), (∃! g : ResourceAllocGame.Profile, ResourceAllocGame.SameOtherPlayers i f g ∧ g ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f g ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i g) ∧ (ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.pessimisticMove i f) ∧ ResourceAllocGame.pessimisticMove i f ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.pessimisticMove i f) ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i (ResourceAllocGame.pessimisticMove i f)) ∧ (ResourceAllocGame.IsBestResponse B i f ↔ ResourceAllocGame.clampPlayer i f = ResourceAllocGame.pessimisticMove i f)) ∧ (∀ (S : Finset (Fin 5)), ∀ i ∈ S, (60⁻¹ • MeasureTheory.Measure.count) {k : Fin 60 | ResourceAllocGame.pickFromNonempty S k = some i} = (↑S.card)⁻¹) ∧ MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.uniformInitLaw B) ∧ ResourceAllocGame.HasFullSupportOn B (ResourceAllocGame.uniformInitLaw B)",
+      "statement_sha256": "4e91b11f6eccd424fabaf9e18ec6ffa7a708c88e548f2e425e7c2d357c535df5",
+      "statement_typed": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.util 0 = 0 ∧ (∀ (x : ℝ), 0 ≤ x → 0 ≤ ResourceAllocGame.util x) ∧ StrictMonoOn ResourceAllocGame.util (Set.Ici 0) ∧ ConcaveOn ℝ (Set.Ici 0) ResourceAllocGame.util ∧ StrictConcaveOn ℝ (Set.Icc 0 1) ResourceAllocGame.util ∧ ∀ (x : ℝ), HasDerivAt ResourceAllocGame.util (if x ≤ 1 then 2 - x else 1) x) ∧ (∀ f ∈ ResourceAllocGame.feasibleSet B, ∀ (i : Fin 5), (∃! g : ResourceAllocGame.Profile, ResourceAllocGame.SameOtherPlayers i f g ∧ g ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f g ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i g) ∧ (ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.pessimisticMove i f) ∧ ResourceAllocGame.pessimisticMove i f ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.pessimisticMove i f) ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i (ResourceAllocGame.pessimisticMove i f)) ∧ (ResourceAllocGame.IsBestResponse B i f ↔ ResourceAllocGame.clampPlayer i f = ResourceAllocGame.pessimisticMove i f)) ∧ (∀ (S : Finset (Fin 5)), ∀ i ∈ S, (60⁻¹ • MeasureTheory.Measure.count : Set (Fin 60) → ENNReal) {k : Fin 60 | ResourceAllocGame.pickFromNonempty S k = some i} = (↑S.card : ENNReal)⁻¹) ∧ MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.uniformInitLaw B) ∧ ResourceAllocGame.HasFullSupportOn B (ResourceAllocGame.uniformInitLaw B)"
+    },
+    {
+      "name": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+      "statement": "∀ (B : ℝ),\n  1 ≤ B →\n    ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],\n      ResourceAllocGame.HasFullSupportOn B μ →\n        (∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 60) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p1CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 60)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p1CoinMeasure);\n                0 < ν {9 / 2} ∧ 0 < ν {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ ν C₂ < min (ν C₁) (ν C₃)) ∧\n          ∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 5) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p2CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 5)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p2Trajectory p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p2CoinMeasure);\n                0 < ν {9 / 2} ∧ 0 < ν {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ ν C₂ < min (ν C₁) (ν C₃)",
+      "statement_sha256": "be4c586e03de7408e1fc0456f5bb001efb006bda4cfc386dc6cdd0a5ac981a0c",
+      "statement_typed": "∀ (B : ℝ),\n  1 ≤ B →\n    ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],\n      ResourceAllocGame.HasFullSupportOn B μ →\n        (∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 60) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p1CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 60)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p1CoinMeasure);\n                0 < (ν : Set ℝ → ENNReal) {9 / 2} ∧ 0 < (ν : Set ℝ → ENNReal) {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ (ν : Set ℝ → ENNReal) C₂ < min ((ν : Set ℝ → ENNReal) C₁) ((ν : Set ℝ → ENNReal) C₃)) ∧\n          ∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 5) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p2CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 5)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p2Trajectory p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p2CoinMeasure);\n                0 < (ν : Set ℝ → ENNReal) {9 / 2} ∧ 0 < (ν : Set ℝ → ENNReal) {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ (ν : Set ℝ → ENNReal) C₂ < min ((ν : Set ℝ → ENNReal) C₁) ((ν : Set ℝ → ENNReal) C₃)"
+    },
+    {
+      "name": "ResourceAllocGame.nashEquilibria_isPathConnected",
+      "statement": "∀ (B : ℝ), 1 ≤ B → IsPathConnected (ResourceAllocGame.nashEquilibria B)",
+      "statement_sha256": "bab15a7c84b1619d61333d12d7c4be7a5c6f6be34417947088008c5d0ad1c438"
+    },
+    {
+      "name": "ResourceAllocGame.p1_exact_law_on_L",
+      "statement": "∀ (B : ℝ), 1 ≤ B → (∀ f₀ ∈ ResourceAllocGame.setL B, (∀ (ω : ℕ → Fin 60), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ∅) ∧ ResourceAllocGame.p1CoinMeasure {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileA} = ENNReal.ofReal (3 / 8) ∧ ResourceAllocGame.p1CoinMeasure {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileB} = ENNReal.ofReal (5 / 8)) ∧ (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setL B) = ENNReal.ofReal (1 / 2500 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B)))",
+      "statement_sha256": "73da88ca2cc005020597e2a19eb0decd40ce6a48f16040df81f1a3cebe529b4e",
+      "statement_typed": "∀ (B : ℝ), 1 ≤ B → (∀ f₀ ∈ ResourceAllocGame.setL B, (∀ (ω : ℕ → Fin 60), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ∅) ∧ (ResourceAllocGame.p1CoinMeasure : Set (ℕ → Fin 60) → ENNReal) {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileA} = ENNReal.ofReal (3 / 8) ∧ (ResourceAllocGame.p1CoinMeasure : Set (ℕ → Fin 60) → ENNReal) {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileB} = ENNReal.ofReal (5 / 8)) ∧ (ResourceAllocGame.uniformInitLaw B : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setL B) = ENNReal.ofReal (1 / 2500 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B)))"
+    },
+    {
+      "name": "ResourceAllocGame.p1_reaches_both_equilibria",
+      "statement": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (1 / 4) * μ (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (1 / 3) * μ (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileB} ∧ (ResourceAllocGame.HasFullSupportOn B μ → 0 < ENNReal.ofReal (1 / 4) * μ (ResourceAllocGame.setIA B) ∧ 0 < ENNReal.ofReal (1 / 3) * μ (ResourceAllocGame.setIB B))",
+      "statement_sha256": "6f3e8fd8e9b77a1c3a395350e88f878bb2bd930b99717d9240788e6ba80990cb",
+      "statement_typed": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (1 / 4) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (1 / 3) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileB} ∧ (ResourceAllocGame.HasFullSupportOn B μ → 0 < ENNReal.ofReal (1 / 4) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIA B) ∧ 0 < ENNReal.ofReal (1 / 3) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIB B))"
+    },
+    {
+      "name": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "statement": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIA B) = ENNReal.ofReal (1 / 16 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ∧ (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIB B) = ENNReal.ofReal (384 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ∧ ENNReal.ofReal (1 / 64 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (128 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (9 / 2))} ∧ (B = 1 → ENNReal.ofReal (1 / 640) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (384 / 390625) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (9 / 2))})",
+      "statement_sha256": "75ab9d359b66aa5f8b284edbc874d98f23ec046ce0d6985a353683af0e547c8b",
+      "statement_typed": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.uniformInitLaw B : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIA B) = ENNReal.ofReal (1 / 16 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ∧ (ResourceAllocGame.uniformInitLaw B : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIB B) = ENNReal.ofReal (384 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ∧ ENNReal.ofReal (1 / 64 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (128 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (9 / 2))} ∧ (B = 1 → ENNReal.ofReal (1 / 640) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (384 / 390625) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 60)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (9 / 2))})"
+    },
+    {
+      "name": "ResourceAllocGame.p2_absorption_bounds",
+      "statement": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (2 / 125) * μ (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 3 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (2 / 25) * μ (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 2 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileB}",
+      "statement_sha256": "d14422bf8686ab382411844a27f8a16db9184e53539b917920c87b62a428298f",
+      "statement_typed": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (2 / 125) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 5)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 3 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (2 / 25) * (μ : Set ResourceAllocGame.Profile → ENNReal) (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure : Set (ResourceAllocGame.Profile × (ℕ → Fin 5)) → ENNReal) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 2 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileB}"
+    },
+    {
+      "name": "ResourceAllocGame.two_equilibria_distinct_welfare",
+      "statement": "∀ (B : ℝ), 1 ≤ B → (∃ fA ∈ ResourceAllocGame.nashEquilibria B, ResourceAllocGame.realizedProfile fA = ResourceAllocGame.profileA ∧ ResourceAllocGame.socialWelfare fA = 1831 / 400) ∧ (∃ fB ∈ ResourceAllocGame.nashEquilibria B, ResourceAllocGame.realizedProfile fB = ResourceAllocGame.profileB ∧ ResourceAllocGame.socialWelfare fB = 9 / 2) ∧ 1831 / 400 - 9 / 2 = 31 / 400 ∧ 1831 / 400 ≠ 9 / 2",
+      "statement_sha256": "54ade55d6db10c3f8da5ddd8c1a6220e86ef0c29ea530947b6cfa78a718e7ef8"
+    }
+  ]
+}

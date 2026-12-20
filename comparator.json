@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+    "ResourceAllocGame.nashEquilibria_isPathConnected",
+    "ResourceAllocGame.two_equilibria_distinct_welfare",
+    "ResourceAllocGame.p1_reaches_both_equilibria",
+    "ResourceAllocGame.p1_uniform_explicit_bounds",
+    "ResourceAllocGame.p2_absorption_bounds",
+    "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+    "ResourceAllocGame.p1_exact_law_on_L"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

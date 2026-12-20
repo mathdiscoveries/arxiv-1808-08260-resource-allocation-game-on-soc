@@ -1,0 +1,2556 @@
+{
+  "status": "PASS",
+  "verify_file": "ResourceAllocGame/Verify.lean",
+  "print_axioms_statements": 109,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 203,
+      "kind": "junk_value_api",
+      "declaration": "ResourceAllocGame.IsUnimodal",
+      "api": ".toReal",
+      "snippet": "∃ m : ℝ, ConvexOn ℝ (Iio m) (fun x : ℝ => (ν (Iic x)).toReal) ∧",
+      "details": [
+        ".toReal",
+        "ENNReal.toReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 220,
+      "kind": "nat_truncating_sub",
+      "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+      "snippet": "∀ x : ℝ, HasDerivAt util (if x ≤ 1 then 2 - x else 1) x) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 323,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+      "snippet": "0 < ν {9 / 2} ∧ 0 < ν {1831 / 400} ∧ ¬ IsUnimodal ν ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p1CoinMeasure",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 350,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+      "snippet": "realizedProfile (p1Trajectory B f₀ ω 4) = profileA } = ENNReal.ofReal (3 / 8 : ℝ) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 354,
+      "kind": "nat_truncating_sub",
+      "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+      "snippet": "ENNReal.ofReal ((1 / 2500 : ℝ) * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B)))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 257,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p1_reaches_both_equilibria",
+      "snippet": "(ENNReal.ofReal (1 / 4 : ℝ) * μ (setIA B) ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 277,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "snippet": "ENNReal.ofReal ((1 / 16 : ℝ) * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 277,
+      "kind": "nat_truncating_sub",
+      "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+      "snippet": "ENNReal.ofReal ((1 / 16 : ℝ) * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p2CoinMeasure",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 303,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.p2_absorption_bounds",
+      "snippet": "(ENNReal.ofReal (2 / 125 : ℝ) * μ (setIA B) ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 113,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.pessimisticMove",
+      "snippet": "(min f.1 (max (4 / 5 : ℝ) (1 - f.2.2.1.1)),",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 113,
+      "kind": "nat_truncating_sub",
+      "declaration": "ResourceAllocGame.pessimisticMove",
+      "snippet": "(min f.1 (max (4 / 5 : ℝ) (1 - f.2.2.1.1)),",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "ResourceAllocGame.pickFromNonempty",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 61,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.playerUtil",
+      "snippet": "| ⟨1, _⟩ => (3 / 5 : ℝ) * util z.1 + (2 / 5 : ℝ) * util z.2.1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.profileA",
+      "snippet": "noncomputable def profileA : ℝ × ℝ × ℝ × ℝ := (4 / 5, 1 / 5, 1 / 2, 1 / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 53,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.profileB",
+      "snippet": "noncomputable def profileB : ℝ × ℝ × ℝ × ℝ := (4 / 5, 1 / 5, 3 / 5, 2 / 5)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 169,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.setIA",
+      "snippet": "(1 / 2 : ℝ) < f.2.1.2 ∧ (1 / 2 : ℝ) < f.2.2.2.1.1 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 175,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.setIB",
+      "snippet": "(1 / 5 : ℝ) < f.2.2.1.1 ∧ (3 / 5 : ℝ) < f.2.2.1.2 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 182,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.setL",
+      "snippet": "(1 / 2 : ℝ) < f.2.1.2 ∧ (1 / 5 : ℝ) < f.2.2.1.1 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 246,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.two_equilibria_distinct_welfare",
+      "snippet": "(∃ fA ∈ nashEquilibria B, realizedProfile fA = profileA ∧ socialWelfare fA = 1831 / 400) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 197,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.uniformInitLaw",
+      "snippet": "(ENNReal.ofReal (1 / 2 : ℝ))⁻¹ • (volume.prod volume).restrict simplex2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 30,
+      "kind": "division_operator",
+      "declaration": "ResourceAllocGame.util",
+      "snippet": "if x ≤ 1 then 2 * x - x ^ 2 / 2 else x + 1 / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "ResourceAllocGame",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ResourceAllocGame/Sanity.lean",
+  "source_files": 9,
+  "sources_sha256": "a1285dbb09b1fa15dca428050846bc7c0ee8a3dc23231047c2b7feadecf262de",
+  "per_file_sha256": {
+    "ResourceAllocGame.lean": "ecb6df30bdf8167fc57aea4535c97921904aa48a0a696ca4cfad1982c8ae6909",
+    "ResourceAllocGame/BestResponse.lean": "20ab89bb46d0cac7de8a8d5bb7792773a595bb8514d40e38e082dc25355a9202",
+    "ResourceAllocGame/Defs.lean": "dc1ee4372225abfa85ad2876445be0a84011a6ca4da5cd5a7c8934792d5f9aa0",
+    "ResourceAllocGame/Dynamics.lean": "c1f091af383c662d65758e236df6aba4e4bf9f294a21fd74d1a08c15d28e6d2d",
+    "ResourceAllocGame/Equilibria.lean": "f3cb22c991e9037eaa84a28aa8f6d90902e10f54e46043886d1ae344b0b42518",
+    "ResourceAllocGame/Sanity.lean": "4ddd145aed59a0ba5899c742fa405e1e7fb31e625bf6fe248381440520487c5c",
+    "ResourceAllocGame/UniformMeasure.lean": "e7a54faffa09f99a37a15c528f88faa94c4caf31a0fb6001897ea0b0f90603c6",
+    "ResourceAllocGame/Unimodality.lean": "a984bae96210a9bd2f837a02b36f5bfb32f544005768193997e4ded354a2d313",
+    "ResourceAllocGame/Verify.lean": "5165bca05a3430cb37f7346ba2b68c867d16e95ee44d5b3f0aa3c467e545506e"
+  },
+  "inputs_sha256": {
+    "ResourceAllocGame/Verify.lean": "5165bca05a3430cb37f7346ba2b68c867d16e95ee44d5b3f0aa3c467e545506e",
+    "ResourceAllocGame.lean": "ecb6df30bdf8167fc57aea4535c97921904aa48a0a696ca4cfad1982c8ae6909",
+    "ResourceAllocGame/BestResponse.lean": "20ab89bb46d0cac7de8a8d5bb7792773a595bb8514d40e38e082dc25355a9202",
+    "ResourceAllocGame/Defs.lean": "dc1ee4372225abfa85ad2876445be0a84011a6ca4da5cd5a7c8934792d5f9aa0",
+    "ResourceAllocGame/Dynamics.lean": "c1f091af383c662d65758e236df6aba4e4bf9f294a21fd74d1a08c15d28e6d2d",
+    "ResourceAllocGame/Equilibria.lean": "f3cb22c991e9037eaa84a28aa8f6d90902e10f54e46043886d1ae344b0b42518",
+    "ResourceAllocGame/UniformMeasure.lean": "e7a54faffa09f99a37a15c528f88faa94c4caf31a0fb6001897ea0b0f90603c6",
+    "ResourceAllocGame/Unimodality.lean": "a984bae96210a9bd2f837a02b36f5bfb32f544005768193997e4ded354a2d313",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6de82828d0a86f2d71e760caa076dee268017256385bece8e75f28e8c847a7b5"
+  },
+  "per_file_code_signatures": {
+    "ResourceAllocGame.lean": {
+      "code_sha256": "8b9025a1a337668931f827ff53d0318c57e31ff41e303f6a0ac71e7faed75cb3",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/BestResponse.lean": {
+      "code_sha256": "05fd055ffdb858dc716612192e2f047ddf61ca41dde36e17e13ef2b623eb1e3a",
+      "code_lines": 736,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          402,
+          false,
+          "mod_doc"
+        ],
+        [
+          428,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "mod_doc"
+        ],
+        [
+          707,
+          false,
+          "mod_doc"
+        ],
+        [
+          707,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Defs.lean": {
+      "code_sha256": "b8c8e0e49c6faa9e2d32c072adb1f9032731ed959be990655a80d9023a716352",
+      "code_lines": 134,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Dynamics.lean": {
+      "code_sha256": "972b9e75674ebbb0200fb32f936b75108a72f8163deebd832eeff61973b4d43a",
+      "code_lines": 2036,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          229,
+          false,
+          "mod_doc"
+        ],
+        [
+          365,
+          false,
+          "mod_doc"
+        ],
+        [
+          445,
+          false,
+          "decl_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "mod_doc"
+        ],
+        [
+          766,
+          false,
+          "decl_doc"
+        ],
+        [
+          1014,
+          false,
+          "mod_doc"
+        ],
+        [
+          1014,
+          false,
+          "decl_doc"
+        ],
+        [
+          1084,
+          false,
+          "mod_doc"
+        ],
+        [
+          1084,
+          false,
+          "decl_doc"
+        ],
+        [
+          1089,
+          false,
+          "decl_doc"
+        ],
+        [
+          1164,
+          false,
+          "decl_doc"
+        ],
+        [
+          1262,
+          false,
+          "mod_doc"
+        ],
+        [
+          1298,
+          false,
+          "decl_doc"
+        ],
+        [
+          1341,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Equilibria.lean": {
+      "code_sha256": "4a5c54bdec4037c542c7d2d29555db7a89b1b9104c5770a99bfe5b1828d7d8f2",
+      "code_lines": 256,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "mod_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Sanity.lean": {
+      "code_sha256": "882f00e17a4b58a772b26cf193ab07685332909193f3aad57ca84e05e79c2b59",
+      "code_lines": 528,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          253,
+          false,
+          "mod_doc"
+        ],
+        [
+          278,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/UniformMeasure.lean": {
+      "code_sha256": "d63b010052299202160e1b1a455cd7e701c1cb87a3c3584bb05460656cdca43b",
+      "code_lines": 609,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          549,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Unimodality.lean": {
+      "code_sha256": "a2d847d83b51fcc3634fb7a6afc56c43d6d9a852a40c93d0d64eede8353f92d5",
+      "code_lines": 340,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ResourceAllocGame/Verify.lean": {
+      "code_sha256": "94175bd54727f2f1c4c7d6e1f5673d1b5722831b398edbcafc0b0a582afa1da6",
+      "code_lines": 111,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6de82828d0a86f2d71e760caa076dee268017256385bece8e75f28e8c847a7b5",
+    "lakefile.toml": "bbc9fb4ab752c679a5f1213cb9357c3b5fd721a42d7460634b739f264277ecab"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ResourceAllocGame.Sanity.sanity_p1Step_pos",
+      "ResourceAllocGame.Sanity.sanity_nashEquilibria_neg",
+      "ResourceAllocGame.Sanity.sanity_isIntervalPartition_neg",
+      "ResourceAllocGame.Sanity.sanity_p1Step_neg",
+      "ResourceAllocGame.Sanity.sanity_isUnimodal_neg",
+      "ResourceAllocGame.Sanity.sanity_isIntervalPartition_pos",
+      "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_realizedProfile_profileA_pos",
+      "ResourceAllocGame.Sanity.sanity_nonBRPlayers_pos",
+      "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_neg",
+      "ResourceAllocGame.Sanity.sanity_isBestResponse_pos",
+      "ResourceAllocGame.Sanity.sanity_feasibleSet_neg",
+      "ResourceAllocGame.Sanity.sanity_playerUtil_pos",
+      "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_pessimisticMove_pos",
+      "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_neg",
+      "ResourceAllocGame.Sanity.sanity_isBestResponse_neg",
+      "ResourceAllocGame.Sanity.p2_absorption_bounds_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_pessimisticMove_neg",
+      "ResourceAllocGame.Sanity.sanity_clampPlayer_pos",
+      "ResourceAllocGame.Sanity.sanity_util_neg",
+      "ResourceAllocGame.Sanity.sanity_nonBRPlayers_neg",
+      "ResourceAllocGame.Sanity.sanity_simplex2_pos",
+      "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_neg",
+      "ResourceAllocGame.Sanity.sanity_profileB_pos",
+      "ResourceAllocGame.Sanity.sanity_util_pos",
+      "ResourceAllocGame.Sanity.sanity_clampPlayer_neg",
+      "ResourceAllocGame.Sanity.p1_reaches_both_equilibria_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_realizedProfile_neg",
+      "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous",
+      "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_playerUtil_neg",
+      "ResourceAllocGame.Sanity.sanity_socialWelfare_neg",
+      "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_pos",
+      "ResourceAllocGame.Sanity.sanity_simplex2_neg",
+      "ResourceAllocGame.Sanity.sanity_p2Trajectory_pos",
+      "ResourceAllocGame.Sanity.sanity_setIA_pos",
+      "ResourceAllocGame.Sanity.sanity_setIB_pos",
+      "ResourceAllocGame.Sanity.sanity_uniformInitLaw_pos",
+      "ResourceAllocGame.Sanity.sanity_socialWelfare_pos",
+      "ResourceAllocGame.Sanity.sanity_profileA_ne_profileB",
+      "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_pos",
+      "ResourceAllocGame.Sanity.sanity_setIA_neg",
+      "ResourceAllocGame.Sanity.sanity_p2Trajectory_neg",
+      "ResourceAllocGame.Sanity.limitWelfare_not_unimodal_and_two_peaks_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_neg",
+      "ResourceAllocGame.Sanity.sanity_setL_pos",
+      "ResourceAllocGame.Sanity.sanity_pickFromNonempty_pos",
+      "ResourceAllocGame.Sanity.sanity_setL_neg",
+      "ResourceAllocGame.Sanity.sanity_pickFromNonempty_neg",
+      "ResourceAllocGame.Sanity.sanity_isUnimodal_pos",
+      "ResourceAllocGame.Sanity.sanity_p1Trajectory_neg",
+      "ResourceAllocGame.Sanity.sanity_setIB_neg",
+      "ResourceAllocGame.Sanity.sanity_feasibleSet_pos",
+      "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_pos",
+      "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_pos",
+      "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_pos",
+      "ResourceAllocGame.Sanity.sanity_uniformInitLaw_neg",
+      "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_neg",
+      "ResourceAllocGame.Sanity.sanity_p1Trajectory_pos",
+      "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+      "ResourceAllocGame.Sanity.sanity_nashEquilibria_pos"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 27,
+    "negative_tests": 27,
+    "errors": []
+  },
+  "declarations_verified": 109,
+  "axioms_stdout_sha256": "9fa02df1431358f715fcf94bfb8b1c44aa2d81dab71b8c7acdb58a7b43e7eefb",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ResourceAllocGame.card_fin60_mod_eq": "∀ {m j : Nat},   instLENat.le 1 m →     instLENat.le m 5 →       instLTNat.lt j m →         Eq (Finset.filter (fun k => Eq (instHMod.hMod k.val m) j) Finset.univ).card (instHDiv.hDiv 60 m)",
+      "ResourceAllocGame.clampPlayer_capped": "∀ (i : Fin 5) (f : ResourceAllocGame.Profile),   ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.clampPlayer i f)",
+      "ResourceAllocGame.clampPlayer_mem_feasible": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →     ∀ (i : Fin 5), Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.clampPlayer i f)",
+      "ResourceAllocGame.clampPlayer_sameOther": "∀ (i : Fin 5) (f : ResourceAllocGame.Profile),   ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.clampPlayer i f)",
+      "ResourceAllocGame.continuous_clampPlayer": "∀ (i : Fin 5), Continuous (ResourceAllocGame.clampPlayer i)",
+      "ResourceAllocGame.continuous_convexCombo": "∀ (f g : ResourceAllocGame.Profile), Continuous fun t => ResourceAllocGame.convexCombo t f g",
+      "ResourceAllocGame.continuous_pessimisticMove": "∀ (i : Fin 5), Continuous (ResourceAllocGame.pessimisticMove i)",
+      "ResourceAllocGame.convexCombo_isMatched": "∀ {t : Real} {f g : ResourceAllocGame.Profile},   ResourceAllocGame.IsMatched f →     ResourceAllocGame.IsMatched g → ResourceAllocGame.IsMatched (ResourceAllocGame.convexCombo t f g)",
+      "ResourceAllocGame.convexCombo_matchedOf_ne": "∀ {B t : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.nashEquilibria B) f →     Real.instLE.le 0 t →       Real.instLE.le t 1 →         Set.instMembership.mem (ResourceAllocGame.nashEquilibria B)           (ResourceAllocGame.convexCombo t (ResourceAllocGame.matchedOf f) f)",
+      "ResourceAllocGame.convexCombo_mem_feasible": "∀ {B t : Real} {f g : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →     Set.instMembership.mem (ResourceAllocGame.feasibleSet B) g →       Real.instLE.le 0 t →         Real.instLE.le t 1 →           Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.convexCombo t f g)",
+      "ResourceAllocGame.convexCombo_one": "∀ (f g : ResourceAllocGame.Profile), Eq (ResourceAllocGame.convexCombo 1 f g) g",
+      "ResourceAllocGame.convexCombo_zero": "∀ (f g : ResourceAllocGame.Profile), Eq (ResourceAllocGame.convexCombo 0 f g) f",
+      "ResourceAllocGame.countable_atoms_of_isProbabilityMeasure": "∀ (ν : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure ν],   (Set.ofPred fun x => Ne (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton x)) 0).Countable",
+      "ResourceAllocGame.exists_zero_atom_in_Ioo": "∀ {ν : MeasureTheory.Measure Real} [MeasureTheory.IsProbabilityMeasure ν] {a b : Real},   Real.instLT.lt a b →     Exists fun c =>       And (Set.instMembership.mem (Set.Ioo a b) c)         (Eq (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton c)) 0)",
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": "∀ (B : Real),   Real.instLE.le 1 B →     And       (And (Eq (ResourceAllocGame.util 0) 0)         (And (∀ (x : Real), Real.instLE.le 0 x → Real.instLE.le 0 (ResourceAllocGame.util x))           (And (StrictMonoOn ResourceAllocGame.util (Set.Ici 0))             (And (ConcaveOn Real (Set.Ici 0) ResourceAllocGame.util)               (And (StrictConcaveOn Real (Set.Icc 0 1) ResourceAllocGame.util)                 (∀ (x : Real),                   HasDerivAt ResourceAllocGame.util (ite (Real.instLE.le x 1) (instHSub.hSub 2 x) 1) x))))))       (And         (∀ (f : ResourceAllocGame.Profile),           Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →             ∀ (i : Fin 5),               And                 (ExistsUnique fun g =>                   And (ResourceAllocGame.SameOtherPlayers i f g)                     (And (Set.instMembership.mem (ResourceAllocGame.feasibleSet B) g)                       (And (ResourceAllocGame.CappedByNeighbors i f g)                         (∀ (h : ResourceAllocGame.Profile),                           ResourceAllocGame.SameOtherPlayers i f h →                             Set.instMembership.mem (ResourceAllocGame.feasibleSet B) h →                               ResourceAllocGame.CappedByNeighbors i f h →                                 Real.instLE.le (ResourceAllocGame.playerUtil i h) (ResourceAllocGame.playerUtil i g)))))                 (And                   (And (ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.pessimisticMove i f))                     (And                       (Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.pessimisticMove i f))                       (And (ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.pessimisticMove i f))                         (∀ (h : ResourceAllocGame.Profile),                           ResourceAllocGame.SameOtherPlayers i f h →                             Set.instMembership.mem (ResourceAllocGame.feasibleSet B) h →                               ResourceAllocGame.CappedByNeighbors i f h →                                 Real.instLE.le (ResourceAllocGame.playerUtil i h)                                   (ResourceAllocGame.playerUtil i (ResourceAllocGame.pessimisticMove i f))))))                   (Iff (ResourceAllocGame.IsBestResponse B i f)                     (Eq (ResourceAllocGame.clampPlayer i f) (ResourceAllocGame.pessimisticMove i f)))))         (And           (∀ (S : Finset (Fin 5)) (i : Fin 5),             SetLike.instMembership.mem S i →               Eq                 (MeasureTheory.Measure.instFunLike.coe                   (instHSMul.hSMul (ENNReal.instInv.inv 60) MeasureTheory.Measure.count)                   (Set.ofPred fun k => Eq (ResourceAllocGame.pickFromNonempty S k) (Option.some i)))                 (ENNReal.instInv.inv S.card.cast))           (And (MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.uniformInitLaw B))             (ResourceAllocGame.HasFullSupportOn B (ResourceAllocGame.uniformInitLaw B)))))",
+      "ResourceAllocGame.hasFullSupportOn_uniformInitLaw": "∀ {B : Real}, Real.instLT.lt 0 B → ResourceAllocGame.HasFullSupportOn B (ResourceAllocGame.uniformInitLaw B)",
+      "ResourceAllocGame.inv_nat_eq_ofReal": "∀ {n : Nat}, instLTNat.lt 0 n → Eq (ENNReal.instInv.inv n.cast) (ENNReal.ofReal (instHDiv.hDiv 1 n.cast))",
+      "ResourceAllocGame.isBestResponse_0_iff": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →         Iff (ResourceAllocGame.IsBestResponse B 0 f) (Real.instLE.le f.snd.fst.fst f.fst)",
+      "ResourceAllocGame.isBestResponse_4_iff": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →         Iff (ResourceAllocGame.IsBestResponse B 4 f) (Real.instLE.le f.snd.snd.snd.fst.snd f.snd.snd.snd.snd)",
+      "ResourceAllocGame.isBestResponse_iff_clamp_eq_pessimistic": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →         ∀ (i : Fin 5),           Iff (ResourceAllocGame.IsBestResponse B i f)             (Eq (ResourceAllocGame.clampPlayer i f) (ResourceAllocGame.pessimisticMove i f))",
+      "ResourceAllocGame.isProbabilityMeasure_leafUnif": "∀ {B : Real}, Real.instLT.lt 0 B → MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.leafUnif B)",
+      "ResourceAllocGame.isProbabilityMeasure_midUnif": "MeasureTheory.IsProbabilityMeasure ResourceAllocGame.midUnif",
+      "ResourceAllocGame.isProbabilityMeasure_p1CoinMeasure": "MeasureTheory.IsProbabilityMeasure ResourceAllocGame.p1CoinMeasure",
+      "ResourceAllocGame.isProbabilityMeasure_p2CoinMeasure": "MeasureTheory.IsProbabilityMeasure ResourceAllocGame.p2CoinMeasure",
+      "ResourceAllocGame.isProbabilityMeasure_unifFin5": "MeasureTheory.IsProbabilityMeasure (instHSMul.hSMul (ENNReal.instInv.inv 5) MeasureTheory.Measure.count)",
+      "ResourceAllocGame.isProbabilityMeasure_unifFin60": "MeasureTheory.IsProbabilityMeasure (instHSMul.hSMul (ENNReal.instInv.inv 60) MeasureTheory.Measure.count)",
+      "ResourceAllocGame.isProbabilityMeasure_uniformInitLaw": "∀ {B : Real}, Real.instLT.lt 0 B → MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.uniformInitLaw B)",
+      "ResourceAllocGame.leafUnif_Icc": "∀ {B : Real},   Real.instLT.lt 0 B → Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.leafUnif B) (Set.Icc 0 B)) 1",
+      "ResourceAllocGame.leafUnif_gt": "∀ {B c : Real},   Real.instLT.lt 0 B →     Real.instLE.le 0 c →       Real.instLE.le c B →         Eq           (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.leafUnif B)             (Set.ofPred fun x => And (Set.instMembership.mem (Set.Icc 0 B) x) (Real.instLT.lt c x)))           (ENNReal.ofReal (instHSub.hSub 1 (instHDiv.hDiv c B)))",
+      "ResourceAllocGame.leafUnif_pos_of_open": "∀ {B : Real},   Real.instLT.lt 0 B →     ∀ {U : Set Real},       IsOpen U →         (Set.instInter.inter U (Set.Icc 0 B)).Nonempty →           ENNReal.instPartialOrder.lt 0             (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.leafUnif B) (Set.instInter.inter U (Set.Icc 0 B)))",
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": "∀ (B : Real),   Real.instLE.le 1 B →     ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],       ResourceAllocGame.HasFullSupportOn B μ →         And           (∀ (W : Prod ResourceAllocGame.Profile (Nat → Fin 60) → Real),             AEMeasurable W (μ.prod ResourceAllocGame.p1CoinMeasure) →               (∀ (p : Prod ResourceAllocGame.Profile (Nat → Fin 60)) (w : Real),                   Filter.Tendsto                       (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                       Filter.atTop (nhds w) →                     Eq (W p) w) →                 have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p1CoinMeasure);                 And                   (ENNReal.instPartialOrder.lt 0                     (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton (9 / 2))))                   (And                     (ENNReal.instPartialOrder.lt 0                       (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton (1831 / 400))))                     (And (Not (ResourceAllocGame.IsUnimodal ν))                       (∀ (P : Nat → Set (Set Real)) (δ : Nat → Real),                         (∀ (n : Nat), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) →                           Filter.Tendsto δ Filter.atTop (nhds 0) →                             Exists fun N =>                               ∀ (n : Nat),                                 GE.ge n N →                                   Exists fun C₁ =>                                     And (Set.instMembership.mem (P n) C₁)                                       (Exists fun C₂ =>                                         And (Set.instMembership.mem (P n) C₂)                                           (Exists fun C₃ =>                                             And (Set.instMembership.mem (P n) C₃)                                               (And                                                 (∀ (x : Real),                                                   Set.instMembership.mem C₁ x →                                                     ∀ (y : Real), Set.instMembership.mem C₂ y → Real.instLT.lt x y)                                                 (And                                                   (∀ (x : Real),                                                     Set.instMembership.mem C₂ x →                                                       ∀ (y : Real), Set.instMembership.mem C₃ y → Real.instLT.lt x y)                                                   (ENNReal.instPartialOrder.lt                                                     (MeasureTheory.Measure.instFunLike.coe ν C₂)                                                     (ENNReal.instMin.min (MeasureTheory.Measure.instFunLike.coe ν C₁)                                                       (MeasureTheory.Measure.instFunLike.coe ν C₃)))))))))))           (∀ (W : Prod ResourceAllocGame.Profile (Nat → Fin 5) → Real),             AEMeasurable W (μ.prod ResourceAllocGame.p2CoinMeasure) →               (∀ (p : Prod ResourceAllocGame.Profile (Nat → Fin 5)) (w : Real),                   Filter.Tendsto                       (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p2Trajectory p.fst p.snd t))                       Filter.atTop (nhds w) →                     Eq (W p) w) →                 have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p2CoinMeasure);                 And                   (ENNReal.instPartialOrder.lt 0                     (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton (9 / 2))))                   (And                     (ENNReal.instPartialOrder.lt 0                       (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton (1831 / 400))))                     (And (Not (ResourceAllocGame.IsUnimodal ν))                       (∀ (P : Nat → Set (Set Real)) (δ : Nat → Real),                         (∀ (n : Nat), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) →                           Filter.Tendsto δ Filter.atTop (nhds 0) →                             Exists fun N =>                               ∀ (n : Nat),                                 GE.ge n N →                                   Exists fun C₁ =>                                     And (Set.instMembership.mem (P n) C₁)                                       (Exists fun C₂ =>                                         And (Set.instMembership.mem (P n) C₂)                                           (Exists fun C₃ =>                                             And (Set.instMembership.mem (P n) C₃)                                               (And                                                 (∀ (x : Real),                                                   Set.instMembership.mem C₁ x →                                                     ∀ (y : Real), Set.instMembership.mem C₂ y → Real.instLT.lt x y)                                                 (And                                                   (∀ (x : Real),                                                     Set.instMembership.mem C₂ x →                                                       ∀ (y : Real), Set.instMembership.mem C₃ y → Real.instLT.lt x y)                                                   (ENNReal.instPartialOrder.lt                                                     (MeasureTheory.Measure.instFunLike.coe ν C₂)                                                     (ENNReal.instMin.min (MeasureTheory.Measure.instFunLike.coe ν C₁)                                                       (MeasureTheory.Measure.instFunLike.coe ν C₃)))))))))))",
+      "ResourceAllocGame.matchedOf_isMatched": "∀ (f : ResourceAllocGame.Profile), ResourceAllocGame.IsMatched (ResourceAllocGame.matchedOf f)",
+      "ResourceAllocGame.matchedOf_mem_feasible": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →     Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.matchedOf f)",
+      "ResourceAllocGame.matched_mem_nashEquilibria": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →     ResourceAllocGame.IsMatched f → Set.instMembership.mem (ResourceAllocGame.nashEquilibria B) f",
+      "ResourceAllocGame.measurableSet_feasibleSet": "∀ (B : Real), MeasurableSet (ResourceAllocGame.feasibleSet B)",
+      "ResourceAllocGame.measurableSet_nonBRPlayers_comp_eq": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {g : ResourceAllocGame.Profile → ResourceAllocGame.Profile},       Continuous g →         (∀ (f : ResourceAllocGame.Profile),             Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →               Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (g f)) →           ∀ (S : Finset (Fin 5)),             MeasurableSet               (Set.ofPred fun f =>                 And (Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f)                   (Eq (ResourceAllocGame.nonBRPlayers B (g f)) S))",
+      "ResourceAllocGame.measurableSet_p1_coord": "∀ (t : Nat) (P : Fin 60 → Prop), MeasurableSet (Set.ofPred fun ω => P (ω t))",
+      "ResourceAllocGame.measurableSet_p2_coord": "∀ (t : Nat) (P : Fin 5 → Prop), MeasurableSet (Set.ofPred fun σ => P (σ t))",
+      "ResourceAllocGame.measurableSet_setIA": "∀ (B : Real), MeasurableSet (ResourceAllocGame.setIA B)",
+      "ResourceAllocGame.measurableSet_setIB": "∀ (B : Real), MeasurableSet (ResourceAllocGame.setIB B)",
+      "ResourceAllocGame.measurableSet_simplex2": "MeasurableSet ResourceAllocGame.simplex2",
+      "ResourceAllocGame.mem_nonBRPlayers": "∀ {B : Real} {f : ResourceAllocGame.Profile} {i : Fin 5},   Iff (SetLike.instMembership.mem (ResourceAllocGame.nonBRPlayers B f) i) (Not (ResourceAllocGame.IsBestResponse B i f))",
+      "ResourceAllocGame.midUnif_between": "∀ {a b : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le (instHAdd.hAdd a b) 1 →         ∀ {T : Set (Prod Real Real)},           MeasurableSet T →             Set.instLE.le T ResourceAllocGame.simplex2 →               Set.instLE.le                   (Set.ofPred fun p =>                     And (Real.instLT.lt a p.fst)                       (And (Real.instLT.lt b p.snd) (Real.instLT.lt (instHAdd.hAdd p.fst p.snd) 1)))                   T →                 Set.instLE.le T                     (Set.ofPred fun p =>                       And (Real.instLE.le a p.fst)                         (And (Real.instLE.le b p.snd) (Real.instLE.le (instHAdd.hAdd p.fst p.snd) 1))) →                   Eq (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.midUnif T)                     (ENNReal.ofReal (instHPow.hPow (instHSub.hSub (instHSub.hSub 1 a) b) 2))",
+      "ResourceAllocGame.midUnif_pos_of_open": "∀ {U : Set (Prod Real Real)},   IsOpen U →     (Set.instInter.inter U ResourceAllocGame.simplex2).Nonempty →       ENNReal.instPartialOrder.lt 0         (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.midUnif           (Set.instInter.inter U ResourceAllocGame.simplex2))",
+      "ResourceAllocGame.midUnif_simplex2": "Eq (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.midUnif ResourceAllocGame.simplex2) 1",
+      "ResourceAllocGame.middle_opt_unique": "∀ {w₁ w₂ c₁ c₂ : Real},   Real.instLT.lt (1 / 3) w₁ →     Real.instLT.lt (1 / 3) w₂ →       Eq (instHAdd.hAdd w₁ w₂) 1 →         Real.instLE.le 0 c₁ →           Real.instLE.le 0 c₂ →             And               (And                 (Real.instLE.le 0                   (Real.instMin.min c₁ (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1) (instHSub.hSub 1 c₂))))                 (And                   (Real.instLE.le                     (Real.instMin.min c₁ (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1) (instHSub.hSub 1 c₂)))                     c₁)                   (And                     (Real.instLE.le 0                       (Real.instMin.min c₂                         (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1) (instHSub.hSub 1 c₁))))                     (And                       (Real.instLE.le                         (Real.instMin.min c₂                           (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1) (instHSub.hSub 1 c₁)))                         c₂)                       (Real.instLE.le                         (instHAdd.hAdd                           (Real.instMin.min c₁                             (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1) (instHSub.hSub 1 c₂)))                           (Real.instMin.min c₂                             (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1) (instHSub.hSub 1 c₁))))                         1)))))               (And                 (∀ (y₁ y₂ : Real),                   Real.instLE.le 0 y₁ →                     Real.instLE.le y₁ c₁ →                       Real.instLE.le 0 y₂ →                         Real.instLE.le y₂ c₂ →                           Real.instLE.le (instHAdd.hAdd y₁ y₂) 1 →                             Real.instLE.le                               (instHAdd.hAdd (instHMul.hMul w₁ (ResourceAllocGame.util y₁))                                 (instHMul.hMul w₂ (ResourceAllocGame.util y₂)))                               (instHAdd.hAdd                                 (instHMul.hMul w₁                                   (ResourceAllocGame.util                                     (Real.instMin.min c₁                                       (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1) (instHSub.hSub 1 c₂)))))                                 (instHMul.hMul w₂                                   (ResourceAllocGame.util                                     (Real.instMin.min c₂                                       (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1)                                         (instHSub.hSub 1 c₁)))))))                 (∀ (y₁ y₂ : Real),                   Real.instLE.le 0 y₁ →                     Real.instLE.le y₁ c₁ →                       Real.instLE.le 0 y₂ →                         Real.instLE.le y₂ c₂ →                           Real.instLE.le (instHAdd.hAdd y₁ y₂) 1 →                             Real.instLE.le                                 (instHAdd.hAdd                                   (instHMul.hMul w₁                                     (ResourceAllocGame.util                                       (Real.instMin.min c₁                                         (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1)                                           (instHSub.hSub 1 c₂)))))                                   (instHMul.hMul w₂                                     (ResourceAllocGame.util                                       (Real.instMin.min c₂                                         (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1)                                           (instHSub.hSub 1 c₁))))))                                 (instHAdd.hAdd (instHMul.hMul w₁ (ResourceAllocGame.util y₁))                                   (instHMul.hMul w₂ (ResourceAllocGame.util y₂))) →                               And                                 (Eq y₁                                   (Real.instMin.min c₁                                     (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₁) 1) (instHSub.hSub 1 c₂))))                                 (Eq y₂                                   (Real.instMin.min c₂                                     (Real.instMax.max (instHSub.hSub (instHMul.hMul 3 w₂) 1) (instHSub.hSub 1 c₁))))))",
+      "ResourceAllocGame.nashEquilibria_isPathConnected": "∀ (B : Real), Real.instLE.le 1 B → IsPathConnected (ResourceAllocGame.nashEquilibria B)",
+      "ResourceAllocGame.no_atom_of_unimodal_ne": "∀ {ν : MeasureTheory.Measure Real} [MeasureTheory.IsProbabilityMeasure ν] {m x : Real},   (ConvexOn Real (Set.Iio m) fun y => (MeasureTheory.Measure.instFunLike.coe ν (Set.Iic y)).toReal) →     (ConcaveOn Real (Set.Ioi m) fun y => (MeasureTheory.Measure.instFunLike.coe ν (Set.Iic y)).toReal) →       Ne x m → Eq (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton x)) 0",
+      "ResourceAllocGame.nonBRPlayers_eq_empty_of_all": "∀ {B : Real} {f : ResourceAllocGame.Profile},   (∀ (i : Fin 5), ResourceAllocGame.IsBestResponse B i f) →     Eq (ResourceAllocGame.nonBRPlayers B f) Finset.instEmptyCollection.emptyCollection",
+      "ResourceAllocGame.nonBRPlayers_eq_of_iff": "∀ {B : Real} {f : ResourceAllocGame.Profile} {S : Finset (Fin 5)},   (∀ (i : Fin 5), Iff (Not (ResourceAllocGame.IsBestResponse B i f)) (SetLike.instMembership.mem S i)) →     Eq (ResourceAllocGame.nonBRPlayers B f) S",
+      "ResourceAllocGame.not_unimodal_of_two_atoms": "∀ {ν : MeasureTheory.Measure Real} [MeasureTheory.IsProbabilityMeasure ν] {a b : Real},   Ne a b →     ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton a)) →       ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton b)) →         Not (ResourceAllocGame.IsUnimodal ν)",
+      "ResourceAllocGame.p1CoinMeasure_cyl2": "∀ {S₀ S₁ : Finset (Fin 5)} {i₀ i₁ : Fin 5},   SetLike.instMembership.mem S₀ i₀ →     SetLike.instMembership.mem S₁ i₁ →       Eq         (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p1CoinMeasure           (Set.ofPred fun ω =>             And (Eq (ResourceAllocGame.pickFromNonempty S₀ (ω 0)) (Option.some i₀))               (Eq (ResourceAllocGame.pickFromNonempty S₁ (ω 1)) (Option.some i₁))))         (instHMul.hMul (ENNReal.instInv.inv S₀.card.cast) (ENNReal.instInv.inv S₁.card.cast))",
+      "ResourceAllocGame.p1CoinMeasure_cyl3": "∀ {S₀ S₁ S₂ : Finset (Fin 5)} {i₀ i₁ i₂ : Fin 5},   SetLike.instMembership.mem S₀ i₀ →     SetLike.instMembership.mem S₁ i₁ →       SetLike.instMembership.mem S₂ i₂ →         Eq           (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p1CoinMeasure             (Set.ofPred fun ω =>               And (Eq (ResourceAllocGame.pickFromNonempty S₀ (ω 0)) (Option.some i₀))                 (And (Eq (ResourceAllocGame.pickFromNonempty S₁ (ω 1)) (Option.some i₁))                   (Eq (ResourceAllocGame.pickFromNonempty S₂ (ω 2)) (Option.some i₂)))))           (instHMul.hMul (instHMul.hMul (ENNReal.instInv.inv S₀.card.cast) (ENNReal.instInv.inv S₁.card.cast))             (ENNReal.instInv.inv S₂.card.cast))",
+      "ResourceAllocGame.p1CoinMeasure_cyl4": "∀ {S₀ S₁ S₂ S₃ : Finset (Fin 5)} {i₀ i₁ i₂ i₃ : Fin 5},   SetLike.instMembership.mem S₀ i₀ →     SetLike.instMembership.mem S₁ i₁ →       SetLike.instMembership.mem S₂ i₂ →         SetLike.instMembership.mem S₃ i₃ →           Eq             (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p1CoinMeasure               (Set.ofPred fun ω =>                 And (Eq (ResourceAllocGame.pickFromNonempty S₀ (ω 0)) (Option.some i₀))                   (And (Eq (ResourceAllocGame.pickFromNonempty S₁ (ω 1)) (Option.some i₁))                     (And (Eq (ResourceAllocGame.pickFromNonempty S₂ (ω 2)) (Option.some i₂))                       (Eq (ResourceAllocGame.pickFromNonempty S₃ (ω 3)) (Option.some i₃))))))             (instHMul.hMul               (instHMul.hMul (instHMul.hMul (ENNReal.instInv.inv S₀.card.cast) (ENNReal.instInv.inv S₁.card.cast))                 (ENNReal.instInv.inv S₂.card.cast))               (ENNReal.instInv.inv S₃.card.cast))",
+      "ResourceAllocGame.p1Step_of_empty": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Eq (ResourceAllocGame.nonBRPlayers B f) Finset.instEmptyCollection.emptyCollection →     ∀ (k : Fin 60), Eq (ResourceAllocGame.p1Step B f k) f",
+      "ResourceAllocGame.p1Trajectory_eq_of_empty_le": "∀ {B : Real} {f₀ : ResourceAllocGame.Profile} {ω : Nat → Fin 60} {t₀ t : Nat},   Eq (ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω t₀))       Finset.instEmptyCollection.emptyCollection →     instLENat.le t₀ t → Eq (ResourceAllocGame.p1Trajectory B f₀ ω t) (ResourceAllocGame.p1Trajectory B f₀ ω t₀)",
+      "ResourceAllocGame.p1_exact_law_on_L": "∀ (B : Real),   Real.instLE.le 1 B →     And       (∀ (f₀ : ResourceAllocGame.Profile),         Set.instMembership.mem (ResourceAllocGame.setL B) f₀ →           And             (∀ (ω : Nat → Fin 60),               Eq (ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω 4))                 Finset.instEmptyCollection.emptyCollection)             (And               (Eq                 (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p1CoinMeasure                   (Set.ofPred fun ω =>                     Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4))                       ResourceAllocGame.profileA))                 (ENNReal.ofReal (3 / 8)))               (Eq                 (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p1CoinMeasure                   (Set.ofPred fun ω =>                     Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4))                       ResourceAllocGame.profileB))                 (ENNReal.ofReal (5 / 8)))))       (Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setL B))         (ENNReal.ofReal           (instHMul.hMul (instHMul.hMul (1 / 2500) (instHSub.hSub 1 (instHDiv.hDiv 1 (instHMul.hMul 2 B))))             (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B))))))",
+      "ResourceAllocGame.p1_reaches_both_equilibria": "∀ (B : Real),   Real.instLE.le 1 B →     ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],       And         (ENNReal.instLE.le           (instHMul.hMul (ENNReal.ofReal (1 / 4)) (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIA B)))           (MeasureTheory.Measure.instFunLike.coe (μ.prod ResourceAllocGame.p1CoinMeasure)             (Set.ofPred fun p =>               Exists fun t =>                 And                   (Eq (ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                     Finset.instEmptyCollection.emptyCollection)                   (Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                     ResourceAllocGame.profileA))))         (And           (ENNReal.instLE.le             (instHMul.hMul (ENNReal.ofReal (1 / 3))               (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIB B)))             (MeasureTheory.Measure.instFunLike.coe (μ.prod ResourceAllocGame.p1CoinMeasure)               (Set.ofPred fun p =>                 Exists fun t =>                   And                     (Eq (ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                       Finset.instEmptyCollection.emptyCollection)                     (Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                       ResourceAllocGame.profileB))))           (ResourceAllocGame.HasFullSupportOn B μ →             And               (ENNReal.instPartialOrder.lt 0                 (instHMul.hMul (ENNReal.ofReal (1 / 4))                   (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIA B))))               (ENNReal.instPartialOrder.lt 0                 (instHMul.hMul (ENNReal.ofReal (1 / 3))                   (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIB B))))))",
+      "ResourceAllocGame.p1_uniform_explicit_bounds": "∀ (B : Real),   Real.instLE.le 1 B →     And       (Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIA B))         (ENNReal.ofReal           (instHMul.hMul (instHMul.hMul (1 / 16) (instHSub.hSub 1 (instHDiv.hDiv 1 (instHMul.hMul 2 B))))             (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B))))))       (And         (Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIB B))           (ENNReal.ofReal             (instHMul.hMul (instHMul.hMul (384 / 15625) (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B))))               (instHSub.hSub 1 (instHDiv.hDiv 2 (instHMul.hMul 5 B))))))         (And           (ENNReal.instLE.le             (ENNReal.ofReal               (instHMul.hMul (instHMul.hMul (1 / 64) (instHSub.hSub 1 (instHDiv.hDiv 1 (instHMul.hMul 2 B))))                 (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B)))))             (MeasureTheory.Measure.instFunLike.coe               ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure)               (Set.ofPred fun p =>                 Filter.Tendsto                   (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                   Filter.atTop (nhds (1831 / 400)))))           (And             (ENNReal.instLE.le               (ENNReal.ofReal                 (instHMul.hMul (instHMul.hMul (128 / 15625) (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B))))                   (instHSub.hSub 1 (instHDiv.hDiv 2 (instHMul.hMul 5 B)))))               (MeasureTheory.Measure.instFunLike.coe                 ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure)                 (Set.ofPred fun p =>                   Filter.Tendsto                     (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.fst p.snd t))                     Filter.atTop (nhds (9 / 2)))))             (Eq B 1 →               And                 (ENNReal.instLE.le (ENNReal.ofReal (1 / 640))                   (MeasureTheory.Measure.instFunLike.coe                     ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure)                     (Set.ofPred fun p =>                       Filter.Tendsto                         (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.fst p.snd t))                         Filter.atTop (nhds (1831 / 400)))))                 (ENNReal.instLE.le (ENNReal.ofReal (384 / 390625))                   (MeasureTheory.Measure.instFunLike.coe                     ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure)                     (Set.ofPred fun p =>                       Filter.Tendsto                         (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.fst p.snd t))                         Filter.atTop (nhds (9 / 2)))))))))",
+      "ResourceAllocGame.p2CoinMeasure_cyl2": "∀ (a b : Fin 5),   Eq     (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p2CoinMeasure       (Set.ofPred fun σ => And (Eq (σ 0) a) (Eq (σ 1) b)))     (ENNReal.ofReal (1 / 25))",
+      "ResourceAllocGame.p2CoinMeasure_cyl3": "∀ (a b c : Fin 5),   Eq     (MeasureTheory.Measure.instFunLike.coe ResourceAllocGame.p2CoinMeasure       (Set.ofPred fun σ => And (Eq (σ 0) a) (And (Eq (σ 1) b) (Eq (σ 2) c))))     (ENNReal.ofReal (1 / 125))",
+      "ResourceAllocGame.p2Trajectory_mem_setSA_of_le": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f₀ : ResourceAllocGame.Profile} {σ : Nat → Fin 5} {t₀ t : Nat},       Set.instMembership.mem (ResourceAllocGame.setSA B) (ResourceAllocGame.p2Trajectory f₀ σ t₀) →         instLENat.le t₀ t → Set.instMembership.mem (ResourceAllocGame.setSA B) (ResourceAllocGame.p2Trajectory f₀ σ t)",
+      "ResourceAllocGame.p2Trajectory_mem_setSB_of_le": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f₀ : ResourceAllocGame.Profile} {σ : Nat → Fin 5} {t₀ t : Nat},       Set.instMembership.mem (ResourceAllocGame.setSB B) (ResourceAllocGame.p2Trajectory f₀ σ t₀) →         instLENat.le t₀ t → Set.instMembership.mem (ResourceAllocGame.setSB B) (ResourceAllocGame.p2Trajectory f₀ σ t)",
+      "ResourceAllocGame.p2_absorption_bounds": "∀ (B : Real),   Real.instLE.le 1 B →     ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],       And         (ENNReal.instLE.le           (instHMul.hMul (ENNReal.ofReal (2 / 125))             (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIA B)))           (MeasureTheory.Measure.instFunLike.coe (μ.prod ResourceAllocGame.p2CoinMeasure)             (Set.ofPred fun p =>               ∀ (t : Nat),                 instLENat.le 3 t →                   Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.fst p.snd t))                     ResourceAllocGame.profileA)))         (ENNReal.instLE.le           (instHMul.hMul (ENNReal.ofReal (2 / 25))             (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIB B)))           (MeasureTheory.Measure.instFunLike.coe (μ.prod ResourceAllocGame.p2CoinMeasure)             (Set.ofPred fun p =>               ∀ (t : Nat),                 instLENat.le 2 t →                   Eq (ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.fst p.snd t))                     ResourceAllocGame.profileB)))",
+      "ResourceAllocGame.pessimisticMove_1_E2": "∀ {f : ResourceAllocGame.Profile},   Real.instLE.le (4 / 5) f.fst →     Real.instLE.le (1 / 5) f.snd.snd.fst.fst →       Eq (ResourceAllocGame.pessimisticMove 1 f)         { fst := f.fst, snd := { fst := { fst := 4 / 5, snd := 1 / 5 }, snd := f.snd.snd } }",
+      "ResourceAllocGame.pessimisticMove_2_E3a": "∀ {f : ResourceAllocGame.Profile},   Real.instLE.le (1 / 2) f.snd.fst.snd →     Real.instLE.le (1 / 2) f.snd.snd.snd.fst.fst →       Eq (ResourceAllocGame.pessimisticMove 2 f)         { fst := f.fst,           snd := { fst := f.snd.fst, snd := { fst := { fst := 1 / 2, snd := 1 / 2 }, snd := f.snd.snd.snd } } }",
+      "ResourceAllocGame.pessimisticMove_2_E3b": "∀ {f : ResourceAllocGame.Profile},   Eq f.snd.fst.snd (1 / 5) →     Real.instLE.le (1 / 2) f.snd.snd.snd.fst.fst →       Eq (ResourceAllocGame.pessimisticMove 2 f)         { fst := f.fst,           snd :=             { fst := f.snd.fst,               snd :=                 { fst := { fst := 1 / 5, snd := Real.instMin.min f.snd.snd.snd.fst.fst (4 / 5) },                   snd := f.snd.snd.snd } } }",
+      "ResourceAllocGame.pessimisticMove_3_E4a": "∀ {f : ResourceAllocGame.Profile},   Real.instLE.le (3 / 5) f.snd.snd.fst.snd →     Real.instLE.le (2 / 5) f.snd.snd.snd.snd →       Eq (ResourceAllocGame.pessimisticMove 3 f)         { fst := f.fst,           snd :=             { fst := f.snd.fst,               snd :=                 { fst := f.snd.snd.fst, snd := { fst := { fst := 3 / 5, snd := 2 / 5 }, snd := f.snd.snd.snd.snd } } } }",
+      "ResourceAllocGame.pessimisticMove_3_E4b": "∀ {f : ResourceAllocGame.Profile},   Eq f.snd.snd.fst.snd (1 / 2) →     Real.instLE.le (1 / 2) f.snd.snd.snd.snd →       Eq (ResourceAllocGame.pessimisticMove 3 f)         { fst := f.fst,           snd :=             { fst := f.snd.fst,               snd :=                 { fst := f.snd.snd.fst, snd := { fst := { fst := 1 / 2, snd := 1 / 2 }, snd := f.snd.snd.snd.snd } } } }",
+      "ResourceAllocGame.pessimisticMove_mem_feasible": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →         ∀ (i : Fin 5), Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.pessimisticMove i f)",
+      "ResourceAllocGame.pessimisticMove_mem_setSA": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.setSA B) f →         ∀ (i : Fin 5), Set.instMembership.mem (ResourceAllocGame.setSA B) (ResourceAllocGame.pessimisticMove i f)",
+      "ResourceAllocGame.pessimisticMove_mem_setSB": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.setSB B) f →         ∀ (i : Fin 5), Set.instMembership.mem (ResourceAllocGame.setSB B) (ResourceAllocGame.pessimisticMove i f)",
+      "ResourceAllocGame.pessimisticMove_unique_max": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f : ResourceAllocGame.Profile},       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) f →         ∀ (i : Fin 5),           And             (And (ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.pessimisticMove i f))               (And (Set.instMembership.mem (ResourceAllocGame.feasibleSet B) (ResourceAllocGame.pessimisticMove i f))                 (And (ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.pessimisticMove i f))                   (∀ (h : ResourceAllocGame.Profile),                     ResourceAllocGame.SameOtherPlayers i f h →                       Set.instMembership.mem (ResourceAllocGame.feasibleSet B) h →                         ResourceAllocGame.CappedByNeighbors i f h →                           Real.instLE.le (ResourceAllocGame.playerUtil i h)                             (ResourceAllocGame.playerUtil i (ResourceAllocGame.pessimisticMove i f))))))             (∀ (g : ResourceAllocGame.Profile),               ResourceAllocGame.SameOtherPlayers i f g →                 Set.instMembership.mem (ResourceAllocGame.feasibleSet B) g →                   ResourceAllocGame.CappedByNeighbors i f g →                     (∀ (h : ResourceAllocGame.Profile),                         ResourceAllocGame.SameOtherPlayers i f h →                           Set.instMembership.mem (ResourceAllocGame.feasibleSet B) h →                             ResourceAllocGame.CappedByNeighbors i f h →                               Real.instLE.le (ResourceAllocGame.playerUtil i h) (ResourceAllocGame.playerUtil i g)) →                       Eq g (ResourceAllocGame.pessimisticMove i f))",
+      "ResourceAllocGame.pickFromNonempty_measure": "∀ (S : Finset (Fin 5)) (i : Fin 5),   SetLike.instMembership.mem S i →     Eq       (MeasureTheory.Measure.instFunLike.coe (instHSMul.hSMul (ENNReal.instInv.inv 60) MeasureTheory.Measure.count)         (Set.ofPred fun k => Eq (ResourceAllocGame.pickFromNonempty S k) (Option.some i)))       (ENNReal.instInv.inv S.card.cast)",
+      "ResourceAllocGame.pickFromNonempty_mem": "∀ {S : Finset (Fin 5)},   S.Nonempty →     ∀ (k : Fin 60),       Exists fun i => And (SetLike.instMembership.mem S i) (Eq (ResourceAllocGame.pickFromNonempty S k) (Option.some i))",
+      "ResourceAllocGame.pickFromNonempty_singleton": "∀ (i : Fin 5) (k : Fin 60), Eq (ResourceAllocGame.pickFromNonempty (Finset.instSingleton.singleton i) k) (Option.some i)",
+      "ResourceAllocGame.playerUtil_clampPlayer": "∀ (i : Fin 5) (f : ResourceAllocGame.Profile),   Eq (ResourceAllocGame.playerUtil i (ResourceAllocGame.clampPlayer i f)) (ResourceAllocGame.playerUtil i f)",
+      "ResourceAllocGame.realizedProfile_of_mem_setSA": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.setSA B) f →     Eq (ResourceAllocGame.realizedProfile f) ResourceAllocGame.profileA",
+      "ResourceAllocGame.realizedProfile_of_mem_setSB": "∀ {B : Real} {f : ResourceAllocGame.Profile},   Set.instMembership.mem (ResourceAllocGame.setSB B) f →     Eq (ResourceAllocGame.realizedProfile f) ResourceAllocGame.profileB",
+      "ResourceAllocGame.setIA_pos_of_fullSupport": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {μ : MeasureTheory.Measure ResourceAllocGame.Profile},       ResourceAllocGame.HasFullSupportOn B μ →         ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIA B))",
+      "ResourceAllocGame.setIB_pos_of_fullSupport": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {μ : MeasureTheory.Measure ResourceAllocGame.Profile},       ResourceAllocGame.HasFullSupportOn B μ →         ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe μ (ResourceAllocGame.setIB B))",
+      "ResourceAllocGame.socialWelfare_eq_of_realizedProfile_eq": "∀ {f g : ResourceAllocGame.Profile},   Eq (ResourceAllocGame.realizedProfile f) (ResourceAllocGame.realizedProfile g) →     Eq (ResourceAllocGame.socialWelfare f) (ResourceAllocGame.socialWelfare g)",
+      "ResourceAllocGame.socialWelfare_of_profileA": "∀ {f : ResourceAllocGame.Profile},   Eq (ResourceAllocGame.realizedProfile f) ResourceAllocGame.profileA →     Eq (ResourceAllocGame.socialWelfare f) (1831 / 400)",
+      "ResourceAllocGame.socialWelfare_of_profileB": "∀ {f : ResourceAllocGame.Profile},   Eq (ResourceAllocGame.realizedProfile f) ResourceAllocGame.profileB → Eq (ResourceAllocGame.socialWelfare f) (9 / 2)",
+      "ResourceAllocGame.tendsto_socialWelfare_of_p1_stop": "∀ {B : Real} {f₀ : ResourceAllocGame.Profile} {ω : Nat → Fin 60} {t₀ : Nat},   Eq (ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω t₀))       Finset.instEmptyCollection.emptyCollection →     Filter.Tendsto (fun t => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B f₀ ω t)) Filter.atTop       (nhds (ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B f₀ ω t₀)))",
+      "ResourceAllocGame.terminal_fDag": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f₁₂ f₅₄ : Real},       Real.instLE.le (4 / 5) f₁₂ →         Real.instLE.le f₁₂ B →           Real.instLE.le (1 / 2) f₅₄ →             Real.instLE.le f₅₄ B →               And                 (Eq                   (ResourceAllocGame.nonBRPlayers B                     { fst := f₁₂,                       snd :=                         { fst := { fst := 4 / 5, snd := 1 / 5 },                           snd :=                             { fst := { fst := 1 / 2, snd := 1 / 2 },                               snd := { fst := { fst := 1 / 2, snd := 1 / 2 }, snd := f₅₄ } } } })                   Finset.instEmptyCollection.emptyCollection)                 (Eq                   (ResourceAllocGame.realizedProfile                     { fst := f₁₂,                       snd :=                         { fst := { fst := 4 / 5, snd := 1 / 5 },                           snd :=                             { fst := { fst := 1 / 2, snd := 1 / 2 },                               snd := { fst := { fst := 1 / 2, snd := 1 / 2 }, snd := f₅₄ } } } })                   ResourceAllocGame.profileA)",
+      "ResourceAllocGame.terminal_fDdag": "∀ {B : Real},   Real.instLE.le 1 B →     ∀ {f₁₂ f₃₂ f₃₄ f₅₄ : Real},       Real.instLE.le (4 / 5) f₁₂ →         Real.instLE.le f₁₂ B →           Real.instLE.le (1 / 5) f₃₂ →             Real.instLE.le (3 / 5) f₃₄ →               Real.instLE.le (instHAdd.hAdd f₃₂ f₃₄) 1 →                 Real.instLE.le (2 / 5) f₅₄ →                   Real.instLE.le f₅₄ B →                     And                       (Eq                         (ResourceAllocGame.nonBRPlayers B                           { fst := f₁₂,                             snd :=                               { fst := { fst := 4 / 5, snd := 1 / 5 },                                 snd :=                                   { fst := { fst := f₃₂, snd := f₃₄ },                                     snd := { fst := { fst := 3 / 5, snd := 2 / 5 }, snd := f₅₄ } } } })                         Finset.instEmptyCollection.emptyCollection)                       (Eq                         (ResourceAllocGame.realizedProfile                           { fst := f₁₂,                             snd :=                               { fst := { fst := 4 / 5, snd := 1 / 5 },                                 snd :=                                   { fst := { fst := f₃₂, snd := f₃₄ },                                     snd := { fst := { fst := 3 / 5, snd := 2 / 5 }, snd := f₅₄ } } } })                         ResourceAllocGame.profileB)",
+      "ResourceAllocGame.two_equilibria_distinct_welfare": "∀ (B : Real),   Real.instLE.le 1 B →     And       (Exists fun fA =>         And (Set.instMembership.mem (ResourceAllocGame.nashEquilibria B) fA)           (And (Eq (ResourceAllocGame.realizedProfile fA) ResourceAllocGame.profileA)             (Eq (ResourceAllocGame.socialWelfare fA) (1831 / 400))))       (And         (Exists fun fB =>           And (Set.instMembership.mem (ResourceAllocGame.nashEquilibria B) fB)             (And (Eq (ResourceAllocGame.realizedProfile fB) ResourceAllocGame.profileB)               (Eq (ResourceAllocGame.socialWelfare fB) (9 / 2))))         (And (Eq (instHSub.hSub (1831 / 400) (9 / 2)) (31 / 400)) (Ne (1831 / 400) (9 / 2))))",
+      "ResourceAllocGame.two_peaks_of_two_atoms": "∀ {ν : MeasureTheory.Measure Real} [MeasureTheory.IsProbabilityMeasure ν] {a b : Real},   Real.instLT.lt a b →     ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton a)) →       ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe ν (Set.instSingletonSet.singleton b)) →         ∀ (P : Nat → Set (Set Real)) (δ : Nat → Real),           (∀ (n : Nat), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) →             Filter.Tendsto δ Filter.atTop (nhds 0) →               Exists fun N =>                 ∀ (n : Nat),                   GE.ge n N →                     Exists fun C₁ =>                       And (Set.instMembership.mem (P n) C₁)                         (Exists fun C₂ =>                           And (Set.instMembership.mem (P n) C₂)                             (Exists fun C₃ =>                               And (Set.instMembership.mem (P n) C₃)                                 (And                                   (∀ (x : Real),                                     Set.instMembership.mem C₁ x →                                       ∀ (y : Real), Set.instMembership.mem C₂ y → Real.instLT.lt x y)                                   (And                                     (∀ (x : Real),                                       Set.instMembership.mem C₂ x →                                         ∀ (y : Real), Set.instMembership.mem C₃ y → Real.instLT.lt x y)                                     (ENNReal.instPartialOrder.lt (MeasureTheory.Measure.instFunLike.coe ν C₂)                                       (ENNReal.instMin.min (MeasureTheory.Measure.instFunLike.coe ν C₁)                                         (MeasureTheory.Measure.instFunLike.coe ν C₃)))))))",
+      "ResourceAllocGame.uniformInitLaw_eq": "∀ (B : Real),   Eq (ResourceAllocGame.uniformInitLaw B)     ((ResourceAllocGame.leafUnif B).prod       (ResourceAllocGame.midUnif.prod         (ResourceAllocGame.midUnif.prod (ResourceAllocGame.midUnif.prod (ResourceAllocGame.leafUnif B)))))",
+      "ResourceAllocGame.uniformInitLaw_setIA": "∀ {B : Real},   Real.instLE.le 1 B →     Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIA B))       (ENNReal.ofReal         (instHMul.hMul (instHMul.hMul (1 / 16) (instHSub.hSub 1 (instHDiv.hDiv 1 (instHMul.hMul 2 B))))           (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B)))))",
+      "ResourceAllocGame.uniformInitLaw_setIB": "∀ {B : Real},   Real.instLE.le 1 B →     Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIB B))       (ENNReal.ofReal         (instHMul.hMul (instHMul.hMul (384 / 15625) (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B))))           (instHSub.hSub 1 (instHDiv.hDiv 2 (instHMul.hMul 5 B)))))",
+      "ResourceAllocGame.uniformInitLaw_setL": "∀ {B : Real},   Real.instLE.le 1 B →     Eq (MeasureTheory.Measure.instFunLike.coe (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setL B))       (ENNReal.ofReal         (instHMul.hMul (instHMul.hMul (1 / 2500) (instHSub.hSub 1 (instHDiv.hDiv 1 (instHMul.hMul 2 B))))           (instHSub.hSub 1 (instHDiv.hDiv 4 (instHMul.hMul 5 B)))))",
+      "ResourceAllocGame.util_concaveOn": "ConcaveOn Real (Set.Ici 0) ResourceAllocGame.util",
+      "ResourceAllocGame.util_hasDerivAt": "∀ (x : Real), HasDerivAt ResourceAllocGame.util (ite (Real.instLE.le x 1) (instHSub.hSub 2 x) 1) x",
+      "ResourceAllocGame.util_le_linear": "∀ (x : Real), Real.instLE.le (ResourceAllocGame.util x) (instHAdd.hAdd x (1 / 2))",
+      "ResourceAllocGame.util_monoOn": "∀ {x y : Real},   Real.instLE.le 0 x → Real.instLE.le x y → Real.instLE.le (ResourceAllocGame.util x) (ResourceAllocGame.util y)",
+      "ResourceAllocGame.util_nonneg": "∀ {x : Real}, Real.instLE.le 0 x → Real.instLE.le 0 (ResourceAllocGame.util x)",
+      "ResourceAllocGame.util_of_gt_one": "∀ {x : Real}, Real.instLT.lt 1 x → Eq (ResourceAllocGame.util x) (instHAdd.hAdd x (1 / 2))",
+      "ResourceAllocGame.util_of_le_one": "∀ {x : Real},   Real.instLE.le x 1 →     Eq (ResourceAllocGame.util x) (instHSub.hSub (instHMul.hMul 2 x) (instHDiv.hDiv (instHPow.hPow x 2) 2))",
+      "ResourceAllocGame.util_strictConcaveOn": "StrictConcaveOn Real (Set.Icc 0 1) ResourceAllocGame.util",
+      "ResourceAllocGame.util_strictMonoOn": "StrictMonoOn ResourceAllocGame.util (Set.Ici 0)",
+      "ResourceAllocGame.util_zero": "Eq (ResourceAllocGame.util 0) 0",
+      "ResourceAllocGame.volume_prod_simplex2": "Eq   (MeasureTheory.Measure.instFunLike.coe (Real.measureSpace.volume.prod Real.measureSpace.volume)     ResourceAllocGame.simplex2)   (ENNReal.ofReal (1 / 2))",
+      "ResourceAllocGame.volume_prod_simplex_between": "∀ {a b : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le (instHAdd.hAdd a b) 1 →         ∀ {T : Set (Prod Real Real)},           Set.instLE.le               (Set.ofPred fun p =>                 And (Real.instLT.lt a p.fst)                   (And (Real.instLT.lt b p.snd) (Real.instLT.lt (instHAdd.hAdd p.fst p.snd) 1)))               T →             Set.instLE.le T                 (Set.ofPred fun p =>                   And (Real.instLE.le a p.fst)                     (And (Real.instLE.le b p.snd) (Real.instLE.le (instHAdd.hAdd p.fst p.snd) 1))) →               Eq (MeasureTheory.Measure.instFunLike.coe (Real.measureSpace.volume.prod Real.measureSpace.volume) T)                 (ENNReal.ofReal (instHDiv.hDiv (instHPow.hPow (instHSub.hSub (instHSub.hSub 1 a) b) 2) 2))",
+      "ResourceAllocGame.volume_prod_simplex_closed": "∀ {a b : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le (instHAdd.hAdd a b) 1 →         Eq           (MeasureTheory.Measure.instFunLike.coe (Real.measureSpace.volume.prod Real.measureSpace.volume)             (Set.ofPred fun p =>               And (Real.instLE.le a p.fst)                 (And (Real.instLE.le b p.snd) (Real.instLE.le (instHAdd.hAdd p.fst p.snd) 1))))           (ENNReal.ofReal (instHDiv.hDiv (instHPow.hPow (instHSub.hSub (instHSub.hSub 1 a) b) 2) 2))",
+      "ResourceAllocGame.volume_prod_simplex_open": "∀ {a b : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le (instHAdd.hAdd a b) 1 →         Eq           (MeasureTheory.Measure.instFunLike.coe (Real.measureSpace.volume.prod Real.measureSpace.volume)             (Set.ofPred fun p =>               And (Real.instLT.lt a p.fst)                 (And (Real.instLT.lt b p.snd) (Real.instLT.lt (instHAdd.hAdd p.fst p.snd) 1))))           (ENNReal.ofReal (instHDiv.hDiv (instHPow.hPow (instHSub.hSub (instHSub.hSub 1 a) b) 2) 2))",
+      "ResourceAllocGame.zeroProfile_isMatched": "ResourceAllocGame.IsMatched ResourceAllocGame.zeroProfile",
+      "ResourceAllocGame.zeroProfile_mem_feasible": "∀ {B : Real},   Real.instLE.le 0 B → Set.instMembership.mem (ResourceAllocGame.feasibleSet B) ResourceAllocGame.zeroProfile"
+    },
+    "verify_axiom_queries_count": 109,
+    "trusted_definition_surface": [
+      "ResourceAllocGame.CappedByNeighbors (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.HasFullSupportOn (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.IsBestResponse (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.IsIntervalPartition (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.IsMatched (ResourceAllocGame.Equilibria)",
+      "ResourceAllocGame.IsUnimodal (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.Profile (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.SameOtherPlayers (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.clampPlayer (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.convexCombo (ResourceAllocGame.Equilibria)",
+      "ResourceAllocGame.feasibleSet (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.leafUnif (ResourceAllocGame.UniformMeasure)",
+      "ResourceAllocGame.leafUnif._proof_1 (ResourceAllocGame.UniformMeasure)",
+      "ResourceAllocGame.matchedOf (ResourceAllocGame.Equilibria)",
+      "ResourceAllocGame.midUnif (ResourceAllocGame.UniformMeasure)",
+      "ResourceAllocGame.midUnif._proof_1 (ResourceAllocGame.UniformMeasure)",
+      "ResourceAllocGame.nashEquilibria (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.nonBRPlayers (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1CoinMeasure (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1CoinMeasure._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1CoinMeasure._proof_2 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1Step (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1Step.match_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1Trajectory (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1Trajectory._f (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p1Trajectory.match_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p2CoinMeasure (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p2Trajectory (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.p2Trajectory._f (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.pessimisticMove (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.pickFromNonempty (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.pickFromNonempty._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.pickFromNonempty._proof_2 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.playerUtil (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.playerUtil._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.playerUtil._proof_2 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.playerUtil._proof_3 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.playerUtil.match_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.profileA (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.profileA._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.profileA._proof_2 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.profileB (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.profileB._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.realizedProfile (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.setIA (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.setIB (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.setL (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.setSA (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.setSA._proof_1 (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.setSA._proof_2 (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.setSA._proof_3 (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.setSB (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.setSB._proof_1 (ResourceAllocGame.Dynamics)",
+      "ResourceAllocGame.simplex2 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.socialWelfare (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.uniformInitLaw (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.util (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.util._proof_1 (ResourceAllocGame.Defs)",
+      "ResourceAllocGame.zeroProfile (ResourceAllocGame.Equilibria)"
+    ],
+    "custom_definition_count": 59,
+    "spec_comparator_checked": 42,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 34,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.util 0 = 0 ∧ (∀ (x : ℝ), 0 ≤ x → 0 ≤ ResourceAllocGame.util x) ∧ StrictMonoOn ResourceAllocGame.util (Set.Ici 0) ∧ ConcaveOn ℝ (Set.Ici 0) ResourceAllocGame.util ∧ StrictConcaveOn ℝ (Set.Icc 0 1) ResourceAllocGame.util ∧ ∀ (x : ℝ), HasDerivAt ResourceAllocGame.util (if x ≤ 1 then 2 - x else 1) x) ∧ (∀ f ∈ ResourceAllocGame.feasibleSet B, ∀ (i : Fin 5), (∃! g : ResourceAllocGame.Profile, ResourceAllocGame.SameOtherPlayers i f g ∧ g ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f g ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i g) ∧ (ResourceAllocGame.SameOtherPlayers i f (ResourceAllocGame.pessimisticMove i f) ∧ ResourceAllocGame.pessimisticMove i f ∈ ResourceAllocGame.feasibleSet B ∧ ResourceAllocGame.CappedByNeighbors i f (ResourceAllocGame.pessimisticMove i f) ∧ ∀ (h : ResourceAllocGame.Profile), ResourceAllocGame.SameOtherPlayers i f h → h ∈ ResourceAllocGame.feasibleSet B → ResourceAllocGame.CappedByNeighbors i f h → ResourceAllocGame.playerUtil i h ≤ ResourceAllocGame.playerUtil i (ResourceAllocGame.pessimisticMove i f)) ∧ (ResourceAllocGame.IsBestResponse B i f ↔ ResourceAllocGame.clampPlayer i f = ResourceAllocGame.pessimisticMove i f)) ∧ (∀ (S : Finset (Fin 5)), ∀ i ∈ S, (60⁻¹ • MeasureTheory.Measure.count) {k : Fin 60 | ResourceAllocGame.pickFromNonempty S k = some i} = (↑S.card)⁻¹) ∧ MeasureTheory.IsProbabilityMeasure (ResourceAllocGame.uniformInitLaw B) ∧ ResourceAllocGame.HasFullSupportOn B (ResourceAllocGame.uniformInitLaw B)",
+      "ResourceAllocGame.nashEquilibria_isPathConnected": "∀ (B : ℝ), 1 ≤ B → IsPathConnected (ResourceAllocGame.nashEquilibria B)",
+      "ResourceAllocGame.two_equilibria_distinct_welfare": "∀ (B : ℝ), 1 ≤ B → (∃ fA ∈ ResourceAllocGame.nashEquilibria B, ResourceAllocGame.realizedProfile fA = ResourceAllocGame.profileA ∧ ResourceAllocGame.socialWelfare fA = 1831 / 400) ∧ (∃ fB ∈ ResourceAllocGame.nashEquilibria B, ResourceAllocGame.realizedProfile fB = ResourceAllocGame.profileB ∧ ResourceAllocGame.socialWelfare fB = 9 / 2) ∧ 1831 / 400 - 9 / 2 = 31 / 400 ∧ 1831 / 400 ≠ 9 / 2",
+      "ResourceAllocGame.p1_reaches_both_equilibria": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (1 / 4) * μ (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (1 / 3) * μ (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | ∃ (t : ℕ), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ∅ ∧ ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B p.1 p.2 t) = ResourceAllocGame.profileB} ∧ (ResourceAllocGame.HasFullSupportOn B μ → 0 < ENNReal.ofReal (1 / 4) * μ (ResourceAllocGame.setIA B) ∧ 0 < ENNReal.ofReal (1 / 3) * μ (ResourceAllocGame.setIB B))",
+      "ResourceAllocGame.p1_uniform_explicit_bounds": "∀ (B : ℝ), 1 ≤ B → (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIA B) = ENNReal.ofReal (1 / 16 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ∧ (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setIB B) = ENNReal.ofReal (384 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ∧ ENNReal.ofReal (1 / 64 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (128 / 15625 * (1 - 4 / (5 * B)) * (1 - 2 / (5 * B))) ≤ ((ResourceAllocGame.uniformInitLaw B).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds (9 / 2))} ∧ (B = 1 → ENNReal.ofReal (1 / 640) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (1831 / 400))} ∧ ENNReal.ofReal (384 / 390625) ≤ ((ResourceAllocGame.uniformInitLaw 1).prod ResourceAllocGame.p1CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 60) | Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory 1 p.1 p.2 t)) Filter.atTop (nhds (9 / 2))})",
+      "ResourceAllocGame.p2_absorption_bounds": "∀ (B : ℝ), 1 ≤ B → ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ], ENNReal.ofReal (2 / 125) * μ (ResourceAllocGame.setIA B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 3 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileA} ∧ ENNReal.ofReal (2 / 25) * μ (ResourceAllocGame.setIB B) ≤ (μ.prod ResourceAllocGame.p2CoinMeasure) {p : ResourceAllocGame.Profile × (ℕ → Fin 5) | ∀ (t : ℕ), 2 ≤ t → ResourceAllocGame.realizedProfile (ResourceAllocGame.p2Trajectory p.1 p.2 t) = ResourceAllocGame.profileB}",
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": "∀ (B : ℝ),\n  1 ≤ B →\n    ∀ (μ : MeasureTheory.Measure ResourceAllocGame.Profile) [MeasureTheory.IsProbabilityMeasure μ],\n      ResourceAllocGame.HasFullSupportOn B μ →\n        (∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 60) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p1CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 60)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p1Trajectory B p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p1CoinMeasure);\n                0 < ν {9 / 2} ∧ 0 < ν {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ ν C₂ < min (ν C₁) (ν C₃)) ∧\n          ∀ (W : ResourceAllocGame.Profile × (ℕ → Fin 5) → ℝ),\n            AEMeasurable W (μ.prod ResourceAllocGame.p2CoinMeasure) →\n              (∀ (p : ResourceAllocGame.Profile × (ℕ → Fin 5)) (w : ℝ), Filter.Tendsto (fun (t : ℕ) => ResourceAllocGame.socialWelfare (ResourceAllocGame.p2Trajectory p.1 p.2 t)) Filter.atTop (nhds w) → W p = w) →\n                have ν := MeasureTheory.Measure.map W (μ.prod ResourceAllocGame.p2CoinMeasure);\n                0 < ν {9 / 2} ∧ 0 < ν {1831 / 400} ∧ ¬ResourceAllocGame.IsUnimodal ν ∧ ∀ (P : ℕ → Set (Set ℝ)) (δ : ℕ → ℝ), (∀ (n : ℕ), ResourceAllocGame.IsIntervalPartition (P n) (δ n)) → Filter.Tendsto δ Filter.atTop (nhds 0) → ∃ (N : ℕ), ∀ n ≥ N, ∃ C₁ ∈ P n, ∃ C₂ ∈ P n, ∃ C₃ ∈ P n, (∀ x ∈ C₁, ∀ y ∈ C₂, x < y) ∧ (∀ x ∈ C₂, ∀ y ∈ C₃, x < y) ∧ ν C₂ < min (ν C₁) (ν C₃)",
+      "ResourceAllocGame.p1_exact_law_on_L": "∀ (B : ℝ), 1 ≤ B → (∀ f₀ ∈ ResourceAllocGame.setL B, (∀ (ω : ℕ → Fin 60), ResourceAllocGame.nonBRPlayers B (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ∅) ∧ ResourceAllocGame.p1CoinMeasure {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileA} = ENNReal.ofReal (3 / 8) ∧ ResourceAllocGame.p1CoinMeasure {ω : ℕ → Fin 60 | ResourceAllocGame.realizedProfile (ResourceAllocGame.p1Trajectory B f₀ ω 4) = ResourceAllocGame.profileB} = ENNReal.ofReal (5 / 8)) ∧ (ResourceAllocGame.uniformInitLaw B) (ResourceAllocGame.setL B) = ENNReal.ofReal (1 / 2500 * (1 - 1 / (2 * B)) * (1 - 4 / (5 * B)))"
+    },
+    "statement_sha256": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": "4e91b11f6eccd424fabaf9e18ec6ffa7a708c88e548f2e425e7c2d357c535df5",
+      "ResourceAllocGame.nashEquilibria_isPathConnected": "bab15a7c84b1619d61333d12d7c4be7a5c6f6be34417947088008c5d0ad1c438",
+      "ResourceAllocGame.two_equilibria_distinct_welfare": "54ade55d6db10c3f8da5ddd8c1a6220e86ef0c29ea530947b6cfa78a718e7ef8",
+      "ResourceAllocGame.p1_reaches_both_equilibria": "6f3e8fd8e9b77a1c3a395350e88f878bb2bd930b99717d9240788e6ba80990cb",
+      "ResourceAllocGame.p1_uniform_explicit_bounds": "75ab9d359b66aa5f8b284edbc874d98f23ec046ce0d6985a353683af0e547c8b",
+      "ResourceAllocGame.p2_absorption_bounds": "d14422bf8686ab382411844a27f8a16db9184e53539b917920c87b62a428298f",
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": "be4c586e03de7408e1fc0456f5bb001efb006bda4cfc386dc6cdd0a5ac981a0c",
+      "ResourceAllocGame.p1_exact_law_on_L": "73da88ca2cc005020597e2a19eb0decd40ce6a48f16040df81f1a3cebe529b4e"
+    },
+    "binders": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": 2,
+      "ResourceAllocGame.nashEquilibria_isPathConnected": 2,
+      "ResourceAllocGame.two_equilibria_distinct_welfare": 2,
+      "ResourceAllocGame.p1_reaches_both_equilibria": 4,
+      "ResourceAllocGame.p1_uniform_explicit_bounds": 2,
+      "ResourceAllocGame.p2_absorption_bounds": 4,
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": 5,
+      "ResourceAllocGame.p1_exact_law_on_L": 2
+    },
+    "witness_coverage": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": "required",
+      "ResourceAllocGame.nashEquilibria_isPathConnected": "required",
+      "ResourceAllocGame.two_equilibria_distinct_welfare": "required",
+      "ResourceAllocGame.p1_reaches_both_equilibria": "required",
+      "ResourceAllocGame.p1_uniform_explicit_bounds": "required",
+      "ResourceAllocGame.p2_absorption_bounds": "required",
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": "required",
+      "ResourceAllocGame.p1_exact_law_on_L": "required"
+    },
+    "nonvacuity": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": "∃ (B : ℝ) (_ : 1 ≤ B), True",
+      "ResourceAllocGame.nashEquilibria_isPathConnected": "∃ (B : ℝ) (_ : 1 ≤ B), True",
+      "ResourceAllocGame.two_equilibria_distinct_welfare": "∃ (B : ℝ) (_ : 1 ≤ B), True",
+      "ResourceAllocGame.p1_reaches_both_equilibria": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ), True",
+      "ResourceAllocGame.p1_uniform_explicit_bounds": "∃ (B : ℝ) (_ : 1 ≤ B), True",
+      "ResourceAllocGame.p2_absorption_bounds": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ), True",
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : ResourceAllocGame.HasFullSupportOn B μ), True",
+      "ResourceAllocGame.p1_exact_law_on_L": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+    },
+    "witnesses": {
+      "ResourceAllocGame.game_wellPosed_and_bestResponse_char": [
+        "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+      ],
+      "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks": [
+        "ResourceAllocGame.Sanity.limitWelfare_not_unimodal_and_two_peaks_nonvacuous"
+      ],
+      "ResourceAllocGame.nashEquilibria_isPathConnected": [
+        "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+      ],
+      "ResourceAllocGame.p1_exact_law_on_L": [
+        "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+      ],
+      "ResourceAllocGame.p1_reaches_both_equilibria": [
+        "ResourceAllocGame.Sanity.p1_reaches_both_equilibria_nonvacuous",
+        "ResourceAllocGame.Sanity.p2_absorption_bounds_nonvacuous"
+      ],
+      "ResourceAllocGame.p1_uniform_explicit_bounds": [
+        "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+      ],
+      "ResourceAllocGame.p2_absorption_bounds": [
+        "ResourceAllocGame.Sanity.p1_reaches_both_equilibria_nonvacuous",
+        "ResourceAllocGame.Sanity.p2_absorption_bounds_nonvacuous"
+      ],
+      "ResourceAllocGame.two_equilibria_distinct_welfare": [
+        "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous"
+      ]
+    },
+    "surface": [
+      "ResourceAllocGame.HasFullSupportOn",
+      "ResourceAllocGame.feasibleSet",
+      "ResourceAllocGame.simplex2",
+      "ResourceAllocGame.Profile",
+      "ResourceAllocGame.uniformInitLaw",
+      "ResourceAllocGame.pickFromNonempty",
+      "ResourceAllocGame.clampPlayer",
+      "ResourceAllocGame.IsBestResponse",
+      "ResourceAllocGame.playerUtil",
+      "ResourceAllocGame.util",
+      "ResourceAllocGame.realizedProfile",
+      "ResourceAllocGame.SameOtherPlayers",
+      "ResourceAllocGame.pessimisticMove",
+      "ResourceAllocGame.CappedByNeighbors",
+      "ResourceAllocGame.nashEquilibria",
+      "ResourceAllocGame.profileB",
+      "ResourceAllocGame.socialWelfare",
+      "ResourceAllocGame.profileA",
+      "ResourceAllocGame.setIB",
+      "ResourceAllocGame.p1Trajectory",
+      "ResourceAllocGame.p1Step",
+      "ResourceAllocGame.nonBRPlayers",
+      "ResourceAllocGame.p1CoinMeasure",
+      "ResourceAllocGame.setIA",
+      "ResourceAllocGame.p2Trajectory",
+      "ResourceAllocGame.p2CoinMeasure",
+      "ResourceAllocGame.IsIntervalPartition",
+      "ResourceAllocGame.IsUnimodal",
+      "ResourceAllocGame.setL"
+    ],
+    "domain_model_surface": [
+      "ResourceAllocGame.HasFullSupportOn",
+      "ResourceAllocGame.feasibleSet",
+      "ResourceAllocGame.simplex2",
+      "ResourceAllocGame.Profile",
+      "ResourceAllocGame.uniformInitLaw",
+      "ResourceAllocGame.pickFromNonempty",
+      "ResourceAllocGame.clampPlayer",
+      "ResourceAllocGame.IsBestResponse",
+      "ResourceAllocGame.playerUtil",
+      "ResourceAllocGame.util",
+      "ResourceAllocGame.realizedProfile",
+      "ResourceAllocGame.SameOtherPlayers",
+      "ResourceAllocGame.pessimisticMove",
+      "ResourceAllocGame.CappedByNeighbors",
+      "ResourceAllocGame.nashEquilibria",
+      "ResourceAllocGame.profileB",
+      "ResourceAllocGame.socialWelfare",
+      "ResourceAllocGame.profileA",
+      "ResourceAllocGame.setIB",
+      "ResourceAllocGame.p1Trajectory",
+      "ResourceAllocGame.p1Step",
+      "ResourceAllocGame.nonBRPlayers",
+      "ResourceAllocGame.p1CoinMeasure",
+      "ResourceAllocGame.setIA",
+      "ResourceAllocGame.p2Trajectory",
+      "ResourceAllocGame.p2CoinMeasure",
+      "ResourceAllocGame.IsIntervalPartition",
+      "ResourceAllocGame.IsUnimodal",
+      "ResourceAllocGame.setL"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "ResourceAllocGame.IsUnimodal",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.game_wellPosed_and_bestResponse_char",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.limitWelfare_not_unimodal_and_two_peaks",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p1CoinMeasure",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p1_exact_law_on_L",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p1_reaches_both_equilibria",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p1_uniform_explicit_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p2CoinMeasure",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.p2_absorption_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.pessimisticMove",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "ResourceAllocGame.pickFromNonempty",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.playerUtil",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.profileA",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.profileB",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.setIA",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.setIB",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.setL",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.two_equilibria_distinct_welfare",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.uniformInitLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ResourceAllocGame.util",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p1Step",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1Step_pos",
+        "statement": "ResourceAllocGame.p1Step 1 ResourceAllocGame.Sanity.fZero 0 = ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.nashEquilibria",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_nashEquilibria_neg",
+        "statement": "ResourceAllocGame.Sanity.fLeaf0Off ∉ ResourceAllocGame.nashEquilibria 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.IsIntervalPartition"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isIntervalPartition_neg",
+        "statement": "¬ResourceAllocGame.IsIntervalPartition {Set.univ} 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p1Step",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1Step_neg",
+        "statement": "ResourceAllocGame.p1Step 1 ResourceAllocGame.Sanity.fLeaf0Off 0 ≠ ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.IsUnimodal"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isUnimodal_neg",
+        "statement": "¬ResourceAllocGame.IsUnimodal (MeasureTheory.Measure.dirac 0 + MeasureTheory.Measure.dirac 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.IsIntervalPartition"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isIntervalPartition_pos",
+        "statement": "ResourceAllocGame.IsIntervalPartition (Set.range fun (n : ℤ) => Set.Ico (↑n) (↑n + 1)) 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ResourceAllocGame.Sanity.p1_uniform_explicit_bounds_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.realizedProfile",
+          "ResourceAllocGame.Sanity.fA",
+          "ResourceAllocGame.profileA"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_realizedProfile_profileA_pos",
+        "statement": "ResourceAllocGame.realizedProfile ResourceAllocGame.Sanity.fA = ResourceAllocGame.profileA"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.nonBRPlayers",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_nonBRPlayers_pos",
+        "statement": "ResourceAllocGame.nonBRPlayers 1 ResourceAllocGame.Sanity.fZero = ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.HasFullSupportOn",
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_neg",
+        "statement": "¬ResourceAllocGame.HasFullSupportOn 1 (MeasureTheory.Measure.dirac ResourceAllocGame.Sanity.fZero)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.IsBestResponse",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isBestResponse_pos",
+        "statement": "ResourceAllocGame.IsBestResponse 1 0 ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.feasibleSet"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_feasibleSet_neg",
+        "statement": "(2, (0, 0), (0, 0), (0, 0), 0) ∉ ResourceAllocGame.feasibleSet 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.playerUtil",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_playerUtil_pos",
+        "statement": "ResourceAllocGame.playerUtil 0 ResourceAllocGame.Sanity.fZero = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ResourceAllocGame.Sanity.nashEquilibria_isPathConnected_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.pessimisticMove",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_pessimisticMove_pos",
+        "statement": "ResourceAllocGame.pessimisticMove 0 ResourceAllocGame.Sanity.fZero = ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.p2CoinMeasure"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_neg",
+        "statement": "ResourceAllocGame.p2CoinMeasure ∅ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.IsBestResponse",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isBestResponse_neg",
+        "statement": "¬ResourceAllocGame.IsBestResponse 1 0 ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile"
+        ],
+        "name": "ResourceAllocGame.Sanity.p2_absorption_bounds_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.pessimisticMove",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_pessimisticMove_neg",
+        "statement": "ResourceAllocGame.pessimisticMove 0 ResourceAllocGame.Sanity.fLeaf0Off ≠ ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.clampPlayer",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_clampPlayer_pos",
+        "statement": "ResourceAllocGame.clampPlayer 0 ResourceAllocGame.Sanity.fZero = ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.util"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_util_neg",
+        "statement": "ResourceAllocGame.util 1 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.nonBRPlayers",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_nonBRPlayers_neg",
+        "statement": "ResourceAllocGame.nonBRPlayers 1 ResourceAllocGame.Sanity.fLeaf0Off ≠ ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.simplex2"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_simplex2_pos",
+        "statement": "(1 / 2, 1 / 2) ∈ ResourceAllocGame.simplex2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.CappedByNeighbors",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_neg",
+        "statement": "¬ResourceAllocGame.CappedByNeighbors 0 ResourceAllocGame.Sanity.fZero (1, (0, 0), (0, 0), (0, 0), 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.profileB"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_profileB_pos",
+        "statement": "ResourceAllocGame.profileB.2.2.1 = 3 / 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.util"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_util_pos",
+        "statement": "ResourceAllocGame.util 0 = 0 ∧ ResourceAllocGame.util (1 / 2) = 7 / 8 ∧ ResourceAllocGame.util 2 = 5 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.clampPlayer"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_clampPlayer_neg",
+        "statement": "ResourceAllocGame.clampPlayer 0 (1, (0, 0), (0, 0), (0, 0), 0) ≠ (1, (0, 0), (0, 0), (0, 0), 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile"
+        ],
+        "name": "ResourceAllocGame.Sanity.p1_reaches_both_equilibria_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.realizedProfile",
+          "ResourceAllocGame.Sanity.fZero",
+          "ResourceAllocGame.profileA"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_realizedProfile_neg",
+        "statement": "ResourceAllocGame.realizedProfile ResourceAllocGame.Sanity.fZero ≠ ResourceAllocGame.profileA"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ResourceAllocGame.Sanity.two_equilibria_distinct_welfare_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ResourceAllocGame.Sanity.game_wellPosed_and_bestResponse_char_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.playerUtil",
+          "ResourceAllocGame.Sanity.fA"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_playerUtil_neg",
+        "statement": "ResourceAllocGame.playerUtil 0 ResourceAllocGame.Sanity.fA ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.socialWelfare",
+          "ResourceAllocGame.Sanity.fA"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_socialWelfare_neg",
+        "statement": "ResourceAllocGame.socialWelfare ResourceAllocGame.Sanity.fA ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.HasFullSupportOn",
+          "ResourceAllocGame.Sanity.fullSuppLaw"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_pos",
+        "statement": "ResourceAllocGame.HasFullSupportOn 1 ResourceAllocGame.Sanity.fullSuppLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.simplex2"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_simplex2_neg",
+        "statement": "(1, 1) ∉ ResourceAllocGame.simplex2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p2Trajectory",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p2Trajectory_pos",
+        "statement": "ResourceAllocGame.p2Trajectory ResourceAllocGame.Sanity.fZero (fun (x : ℕ) => 0) 0 = ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setIA",
+          "ResourceAllocGame.Sanity.fIA"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setIA_pos",
+        "statement": "ResourceAllocGame.Sanity.fIA ∈ ResourceAllocGame.setIA 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setIB",
+          "ResourceAllocGame.Sanity.fIB"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setIB_pos",
+        "statement": "ResourceAllocGame.Sanity.fIB ∈ ResourceAllocGame.setIB 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.uniformInitLaw"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_uniformInitLaw_pos",
+        "statement": "(ResourceAllocGame.uniformInitLaw 1) ∅ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.socialWelfare",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_socialWelfare_pos",
+        "statement": "ResourceAllocGame.socialWelfare ResourceAllocGame.Sanity.fZero = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.profileA",
+          "ResourceAllocGame.profileB"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_profileA_ne_profileB",
+        "statement": "ResourceAllocGame.profileA ≠ ResourceAllocGame.profileB"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.CappedByNeighbors",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_pos",
+        "statement": "ResourceAllocGame.CappedByNeighbors 0 ResourceAllocGame.Sanity.fZero ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setIA",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setIA_neg",
+        "statement": "ResourceAllocGame.Sanity.fZero ∉ ResourceAllocGame.setIA 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p2Trajectory",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p2Trajectory_neg",
+        "statement": "ResourceAllocGame.p2Trajectory ResourceAllocGame.Sanity.fLeaf0Off (fun (x : ℕ) => 0) 1 ≠ ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.HasFullSupportOn"
+        ],
+        "name": "ResourceAllocGame.Sanity.limitWelfare_not_unimodal_and_two_peaks_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B) (μ : MeasureTheory.Measure ResourceAllocGame.Profile) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : ResourceAllocGame.HasFullSupportOn B μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.p1CoinMeasure"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_neg",
+        "statement": "ResourceAllocGame.p1CoinMeasure ∅ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setL",
+          "ResourceAllocGame.Sanity.fL"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setL_pos",
+        "statement": "ResourceAllocGame.Sanity.fL ∈ ResourceAllocGame.setL 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.pickFromNonempty"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_pickFromNonempty_pos",
+        "statement": "ResourceAllocGame.pickFromNonempty {0} 0 = some 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setL",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setL_neg",
+        "statement": "ResourceAllocGame.Sanity.fZero ∉ ResourceAllocGame.setL 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.pickFromNonempty"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_pickFromNonempty_neg",
+        "statement": "ResourceAllocGame.pickFromNonempty ∅ 0 ≠ some 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.IsUnimodal"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_isUnimodal_pos",
+        "statement": "ResourceAllocGame.IsUnimodal (MeasureTheory.Measure.dirac 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p1Trajectory",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1Trajectory_neg",
+        "statement": "ResourceAllocGame.p1Trajectory 1 ResourceAllocGame.Sanity.fLeaf0Off (fun (x : ℕ) => 0) 1 ≠ ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.setIB",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_setIB_neg",
+        "statement": "ResourceAllocGame.Sanity.fZero ∉ ResourceAllocGame.setIB 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.feasibleSet",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_feasibleSet_pos",
+        "statement": "ResourceAllocGame.Sanity.fZero ∈ ResourceAllocGame.feasibleSet 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.SameOtherPlayers",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_pos",
+        "statement": "ResourceAllocGame.SameOtherPlayers 0 ResourceAllocGame.Sanity.fZero (1, (0, 0), (0, 0), (0, 0), 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.p1CoinMeasure"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_pos",
+        "statement": "ResourceAllocGame.p1CoinMeasure Set.univ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.p2CoinMeasure"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_pos",
+        "statement": "ResourceAllocGame.p2CoinMeasure Set.univ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.uniformInitLaw"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_uniformInitLaw_neg",
+        "statement": "(ResourceAllocGame.uniformInitLaw 1) (Set.Ioo 0 1 ×ˢ (Set.Ioo 0 (1 / 2) ×ˢ Set.Ioo 0 (1 / 2)) ×ˢ (Set.Ioo 0 (1 / 2) ×ˢ Set.Ioo 0 (1 / 2)) ×ˢ (Set.Ioo 0 (1 / 2) ×ˢ Set.Ioo 0 (1 / 2)) ×ˢ Set.Ioo 0 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ResourceAllocGame.SameOtherPlayers",
+          "ResourceAllocGame.Sanity.fZero",
+          "ResourceAllocGame.Sanity.fLeaf0Off"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_neg",
+        "statement": "¬ResourceAllocGame.SameOtherPlayers 0 ResourceAllocGame.Sanity.fZero ResourceAllocGame.Sanity.fLeaf0Off"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.p1Trajectory",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_p1Trajectory_pos",
+        "statement": "ResourceAllocGame.p1Trajectory 1 ResourceAllocGame.Sanity.fZero (fun (x : ℕ) => 0) 0 = ResourceAllocGame.Sanity.fZero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ResourceAllocGame.Sanity.p1_exact_law_on_L_nonvacuous",
+        "statement": "∃ (B : ℝ) (_ : 1 ≤ B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ResourceAllocGame.Profile",
+          "ResourceAllocGame.nashEquilibria",
+          "ResourceAllocGame.Sanity.fZero"
+        ],
+        "name": "ResourceAllocGame.Sanity.sanity_nashEquilibria_pos",
+        "statement": "ResourceAllocGame.Sanity.fZero ∈ ResourceAllocGame.nashEquilibria 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_pos",
+        "ResourceAllocGame.Sanity.sanity_clampPlayer_pos",
+        "ResourceAllocGame.Sanity.sanity_feasibleSet_pos",
+        "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_pos",
+        "ResourceAllocGame.Sanity.sanity_isBestResponse_pos",
+        "ResourceAllocGame.Sanity.sanity_isIntervalPartition_pos",
+        "ResourceAllocGame.Sanity.sanity_isUnimodal_pos",
+        "ResourceAllocGame.Sanity.sanity_nashEquilibria_pos",
+        "ResourceAllocGame.Sanity.sanity_nonBRPlayers_pos",
+        "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_pos",
+        "ResourceAllocGame.Sanity.sanity_p1Step_pos",
+        "ResourceAllocGame.Sanity.sanity_p1Trajectory_pos",
+        "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_pos",
+        "ResourceAllocGame.Sanity.sanity_p2Trajectory_pos",
+        "ResourceAllocGame.Sanity.sanity_pessimisticMove_pos",
+        "ResourceAllocGame.Sanity.sanity_pickFromNonempty_pos",
+        "ResourceAllocGame.Sanity.sanity_playerUtil_pos",
+        "ResourceAllocGame.Sanity.sanity_profileB_pos",
+        "ResourceAllocGame.Sanity.sanity_realizedProfile_profileA_pos",
+        "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_pos",
+        "ResourceAllocGame.Sanity.sanity_setIA_pos",
+        "ResourceAllocGame.Sanity.sanity_setIB_pos",
+        "ResourceAllocGame.Sanity.sanity_setL_pos",
+        "ResourceAllocGame.Sanity.sanity_simplex2_pos",
+        "ResourceAllocGame.Sanity.sanity_socialWelfare_pos",
+        "ResourceAllocGame.Sanity.sanity_uniformInitLaw_pos",
+        "ResourceAllocGame.Sanity.sanity_util_pos"
+      ],
+      "negative": [
+        "ResourceAllocGame.Sanity.sanity_cappedByNeighbors_neg",
+        "ResourceAllocGame.Sanity.sanity_clampPlayer_neg",
+        "ResourceAllocGame.Sanity.sanity_feasibleSet_neg",
+        "ResourceAllocGame.Sanity.sanity_hasFullSupportOn_neg",
+        "ResourceAllocGame.Sanity.sanity_isBestResponse_neg",
+        "ResourceAllocGame.Sanity.sanity_isIntervalPartition_neg",
+        "ResourceAllocGame.Sanity.sanity_isUnimodal_neg",
+        "ResourceAllocGame.Sanity.sanity_nashEquilibria_neg",
+        "ResourceAllocGame.Sanity.sanity_nonBRPlayers_neg",
+        "ResourceAllocGame.Sanity.sanity_p1CoinMeasure_neg",
+        "ResourceAllocGame.Sanity.sanity_p1Step_neg",
+        "ResourceAllocGame.Sanity.sanity_p1Trajectory_neg",
+        "ResourceAllocGame.Sanity.sanity_p2CoinMeasure_neg",
+        "ResourceAllocGame.Sanity.sanity_p2Trajectory_neg",
+        "ResourceAllocGame.Sanity.sanity_pessimisticMove_neg",
+        "ResourceAllocGame.Sanity.sanity_pickFromNonempty_neg",
+        "ResourceAllocGame.Sanity.sanity_playerUtil_neg",
+        "ResourceAllocGame.Sanity.sanity_profileA_ne_profileB",
+        "ResourceAllocGame.Sanity.sanity_realizedProfile_neg",
+        "ResourceAllocGame.Sanity.sanity_sameOtherPlayers_neg",
+        "ResourceAllocGame.Sanity.sanity_setIA_neg",
+        "ResourceAllocGame.Sanity.sanity_setIB_neg",
+        "ResourceAllocGame.Sanity.sanity_setL_neg",
+        "ResourceAllocGame.Sanity.sanity_simplex2_neg",
+        "ResourceAllocGame.Sanity.sanity_socialWelfare_neg",
+        "ResourceAllocGame.Sanity.sanity_uniformInitLaw_neg",
+        "ResourceAllocGame.Sanity.sanity_util_neg"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "772805abbf3cba09c7295d0c2bf48a99337e1fa5dfcacb0c8db67f5377ed8a32",
+      "reader_sha256": "6de82828d0a86f2d71e760caa076dee268017256385bece8e75f28e8c847a7b5",
+      "reason": "manifest-name-sync"
+    }
+  }
+}
