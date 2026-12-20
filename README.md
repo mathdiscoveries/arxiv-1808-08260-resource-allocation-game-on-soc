@@ -15,7 +15,7 @@ For every real endowment $B \ge 1$, the explicit 5-player path game $G_B$ on $1 
 ### Main Theorems (`C1`--`C7`)
 
 2. **`nashEquilibria_isPathConnected` (C1)** — The Nash-equilibrium set $\operatorname{NE}$ of $G_B$ is path-connected in the Euclidean topology (specializing the general connectedness geometry of Lee et al., Lemma 21, Theorem 22, and Corollary 24, to $G_B$).
-3. **`two_equilibria_distinct_welfare` (C2)** — Explicit Nash equilibria realizing $A = (4/5, 1/5, 1/2, 1/2)$ and $B^* = (4/5, 1/5, 3/5, 2/5)$ have welfares $\operatorname{SW}(A) = 1831/400$ and $\operatorname{SW}(B^*) = 9/2$, differing by $31/400$.
+3. **`two_equilibria_distinct_welfare` (C2)** — There exist Nash equilibria of $G_B$ realizing $A = (4/5, 1/5, 1/2, 1/2)$ and $B^* = (4/5, 1/5, 3/5, 2/5)$ with welfares $\operatorname{SW}(A) = 1831/400$ and $\operatorname{SW}(B^*) = 9/2$, differing by $31/400$ (proved in `ResourceAllocGame/Equilibria.lean` using the matched proposal profiles `profileAFull` and `profileBFull` as proof witnesses).
 4. **`p1_reaches_both_equilibria` (C3)** — Under Protocol P1 (uniform mover among non-best-responding players) and any initial probability law $\mu$ on $\mathbb{R}^8$, $\mathbb{P}(\tau < \infty \land z(\tau) = A) \ge \mu(I_A)/4$ and $\mathbb{P}(\tau < \infty \land z(\tau) = B^*) \ge \mu(I_B)/3$, both positive for full-support $\mu$.
 5. **`p1_uniform_explicit_bounds` (C4)** — Under $\mu_{\mathrm{unif}}$, exact formulas $\mu_{\mathrm{unif}}(I_A) = \frac{1}{16}(1 - \frac{1}{2B})(1 - \frac{4}{5B})$ and $\mu_{\mathrm{unif}}(I_B) = \frac{384}{15625}(1 - \frac{4}{5B})(1 - \frac{2}{5B})$, yielding explicit limit-welfare atom lower bounds ($1/640$ and $384/390625$ at uniform endowment $B = 1$).
 6. **`p2_absorption_bounds` (C5)** — Under Protocol P2 (uniform mover among all five players) and any initial probability law $\mu$ on $\mathbb{R}^8$, $\mathbb{P}(\forall t \ge 3,\; z(t) = A) \ge \frac{2}{125}\mu(I_A)$ and $\mathbb{P}(\forall t \ge 2,\; z(t) = B^*) \ge \frac{2}{25}\mu(I_B)$.
@@ -34,7 +34,7 @@ For every real endowment $B \ge 1$, the explicit 5-player path game $G_B$ on $1 
 - `Solution.lean` — Re-exports the proved library `ResourceAllocGame`.
 - `ResourceAllocGame/Defs.lean` — Core definitions matching `Challenge.lean` byte-for-byte.
 - `ResourceAllocGame/BestResponse.lean` — Properties of `util`, Lemma 1–2 unique best responses, uniform `Fin 60` selection, and C0.
-- `ResourceAllocGame/Equilibria.lean` — Path-connectedness of `NE` (C1) and exact welfare of `A`, `B*` (C2).
+- `ResourceAllocGame/Equilibria.lean` — Path-connectedness of `NE` (C1) and existence of Nash equilibria realizing `A`, `B*` with exact welfares via proof witnesses `profileAFull` and `profileBFull` (C2).
 - `ResourceAllocGame/UniformMeasure.lean` — Exact Lebesgue product calculations for `uniformInitLaw B` on `F`, `I_A`, `I_B`, `L`, and full support.
 - `ResourceAllocGame/Dynamics.lean` — Protocol P1 branching bounds (C3), uniform bounds (C4), Protocol P2 absorption invariance (C5), and 9-branch exact decision tree on `L` (C7).
 - `ResourceAllocGame/Unimodality.lean` — Khinchin unimodality continuity lemma, two-atom refutation, and fine-partition two-peak histogram theorem (C6).

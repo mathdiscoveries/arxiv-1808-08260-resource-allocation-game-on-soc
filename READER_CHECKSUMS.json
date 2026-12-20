@@ -4,33 +4,95 @@
   "files": [
     {
       "path": "README.md",
-      "source_sha256": "600a2a85c5825a28fef588f6b86d1479260de16a22407918a155c34c6b366b77",
+      "source_sha256": "8d5a6a716db7fc2aa1587ef4814d46ec8308ef961dc1ad2384eda6e5f219c305",
       "source_lines": 49,
-      "reader_sha256": "d95a9ce3df7efbeab9fc3094c0ebd0ae0b43cc057de48e2e766640236c5dd94c",
+      "reader_sha256": "e0722966217d8ca00e366ec013d1fa2d759212d8bac3d82f35c93d4716ea5af9",
       "reader_lines": 51,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "ResourceAllocGame/Equilibria.lean",
+      "source_sha256": "5d43f46612b7d0f532c42c1e645b10d7359260a043088a445a8b49041a79b348",
+      "source_lines": 313,
+      "reader_sha256": "5d43f46612b7d0f532c42c1e645b10d7359260a043088a445a8b49041a79b348",
+      "reader_lines": 313,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f3cb22c991e9037eaa84a28aa8f6d90902e10f54e46043886d1ae344b0b42518",
+      "dossier_code_sha256": "4a5c54bdec4037c542c7d2d29555db7a89b1b9104c5770a99bfe5b1828d7d8f2",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "mod_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "ResourceAllocGame/fidelity.json",
       "source_sha256": "8c3e76f71e45db6ff625b9f1f9023bb04fa497bbc35249e33dafba82a150476b",
       "source_lines": 584,
-      "reader_sha256": "50727bee0ca3c709cafeef35b7cc863d2179018b091ecc34b85821fb47ba07e7",
-      "reader_lines": 546,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "842532c0148845df4b95ee1e7483859b8fb8312a8a55ba8ea5071c22f5f999b7",
+      "reader_lines": 547,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "ResourceAllocGame/receipt.json",
-      "source_sha256": "569724966f2dd55eec0eb87a94ac3d2afa94a75ae90ba0cbd95a5aabce2da404",
-      "source_lines": 2778,
-      "reader_sha256": "123812d2d829af2b2fa025dbd1fb5886a57586c474f6b09b2110b21a4d43beef",
+      "source_sha256": "09106d6d3aab158a89f6e3d6319a59ecaa64a562a5326bc867d41376c3e92613",
+      "source_lines": 2788,
+      "reader_sha256": "21df76e5e2193eff3662cd4627ba4c5d6fe317599781366f6d2b98ead8d97c3c",
       "reader_lines": 2556,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "fc0c11864816898ab9595db52ec6403a04d33914cdd8450f9f95dda50f272e79",
+      "source_sha256": "75f66e14503b161125a36a5bd448f38438508d52439d141cfb77154476c46bb3",
       "source_lines": 107,
-      "reader_sha256": "7aa51839b2bd5eba2e7bd30725af78aacc9eee7c0e928b879c2766b63fe7006a",
+      "reader_sha256": "c5f6e7aa1837ff8341869fc81ebc8806efe2207e39acdbb430c397ecfc1d3567",
       "reader_lines": 106,
       "summary": "standalone reader metadata export"
     },

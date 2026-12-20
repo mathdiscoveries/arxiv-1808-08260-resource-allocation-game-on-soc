@@ -93,7 +93,7 @@ alignment:
     - name: "nashEquilibria_isPathConnected"
       informal: "Claim C1: for every B >= 1, the Nash-equilibrium set NE of G_B is path-connected in the Euclidean topology."
     - name: "two_equilibria_distinct_welfare"
-      informal: "Claim C2: explicit Nash equilibria realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5) with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400."
+      informal: "Claim C2: for every B >= 1, there exist Nash equilibria of G_B realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5), with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400 (proved in ResourceAllocGame/Equilibria.lean using the matched proposal profiles profileAFull and profileBFull as witnesses)."
     - name: "p1_reaches_both_equilibria"
       informal: "Claim C3: under Protocol P1 and any initial probability law mu, P(tau < infinity and z(tau) = A) >= mu(I_A)/4 and P(tau < infinity and z(tau) = B*) >= mu(I_B)/3, both strictly positive for full-support mu."
     - name: "p1_uniform_explicit_bounds"

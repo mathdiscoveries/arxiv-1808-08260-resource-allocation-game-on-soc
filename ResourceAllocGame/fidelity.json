@@ -3,7 +3,7 @@
   "target": "ResourceAllocGame",
   "spec_module": "Challenge",
   "spec_sha256": "834ce82e5d8a55f10ceef0ad1aecab73c01f391e0daf1b9fe957a0cb1d516dcd",
-  "sources_sha256": "a1285dbb09b1fa15dca428050846bc7c0ee8a3dc23231047c2b7feadecf262de",
+  "sources_sha256": "5ef6d6175012a00b62a117b94634e066b62958a47a7e90cc418bfcfd18f30194",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "econ-finance",
@@ -41,7 +41,7 @@
     },
     {
       "claim_id": "C2",
-      "informal_statement": "Claim C2: explicit Nash equilibria realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5) with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400.",
+      "informal_statement": "Claim C2: for every B >= 1, there exist Nash equilibria of G_B realizing A = (4/5, 1/5, 1/2, 1/2) and B* = (4/5, 1/5, 3/5, 2/5), with SW(A) = 1831/400, SW(B*) = 9/2, and difference 31/400 (proved in ResourceAllocGame/Equilibria.lean using the matched proposal profiles profileAFull and profileBFull as witnesses).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -542,5 +542,6 @@
       "fidelity": "qualified",
       "notes": "The common quadratic branch on [0,1] has positive decreasing slope and joins a line of slope one. Negative arguments of the total real function are outside feasible play."
     }
-  ]
+  ],
+  "shipped_source_files": 9
 }

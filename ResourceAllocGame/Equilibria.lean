@@ -20,8 +20,9 @@ Proves:
 - Every matched feasible profile is a Nash equilibrium.
 - Every Nash equilibrium `f` connects linearly inside `NE` to `matchedOf f`, which connects
   linearly inside `M ⊆ NE` to `zeroProfile`, yielding `IsPathConnected (nashEquilibria B)` (C1).
-- Explicit matched Nash equilibria `profileAFull` and `profileBFull` realize `A` and `B*` with
-  `SW(A) = 1831/400`, `SW(B*) = 9/2`, and `SW(A) - SW(B*) = 31/400` (C2).
+- Existence of Nash equilibria realizing `A` and `B*` with `SW(A) = 1831/400`, `SW(B*) = 9/2`,
+  and `SW(A) - SW(B*) = 31/400` (C2), proved using the matched proposal profiles
+  `profileAFull` and `profileBFull` as witnesses.
 -/
 
 @[expose] public section
@@ -51,11 +52,11 @@ def convexCombo (t : ℝ) (f g : Profile) : Profile :=
    ((1 - t) * f.2.2.2.1.1 + t * g.2.2.2.1.1, (1 - t) * f.2.2.2.1.2 + t * g.2.2.2.1.2),
    (1 - t) * f.2.2.2.2 + t * g.2.2.2.2)
 
-/-- Explicit matched Nash equilibrium realizing `A = (4/5, 1/5, 1/2, 1/2)`. -/
+/-- Matched proposal profile used as a library proof witness for C2 realizing `A = (4/5, 1/5, 1/2, 1/2)`. -/
 noncomputable def profileAFull : Profile :=
   (4 / 5, (4 / 5, 1 / 5), (1 / 5, 1 / 2), (1 / 2, 1 / 2), 1 / 2)
 
-/-- Explicit matched Nash equilibrium realizing `B* = (4/5, 1/5, 3/5, 2/5)`. -/
+/-- Matched proposal profile used as a library proof witness for C2 realizing `B* = (4/5, 1/5, 3/5, 2/5)`. -/
 noncomputable def profileBFull : Profile :=
   (4 / 5, (4 / 5, 1 / 5), (1 / 5, 3 / 5), (3 / 5, 2 / 5), 2 / 5)
 
