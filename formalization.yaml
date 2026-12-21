@@ -18,12 +18,12 @@ sources:
   - title: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
+    id: "https://doi.org/10.5281/zenodo.25498010"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
+    location: "https://doi.org/10.5281/zenodo.25498010"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 7 main theorems (C1-C7) and 1 supporting proposition (C0) -- 8 of 8 compared declarations, zero external Lean barriers -- are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 7 main theorems (C1-C7) and 1 supporting proposition (C0) -- 8 of 8 compared declarations, zero external Lean barriers -- are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc."
   - title: "Resource Allocation Game on Social Networks: Best Response Dynamics and Convergence"
     authors:
       - "Wei-Chun Lee"
