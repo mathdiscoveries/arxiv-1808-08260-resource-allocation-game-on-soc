@@ -1,0 +1,622 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "weights_sum_to_one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ideal_amounts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "utility_nonneg_increasing_concave_on_grid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "closed_form_best_response_equals_brute_force",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "leaf_best_response_is_full_cap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "matched_A_and_B_are_equilibria_B1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "matched_A_and_B_are_equilibria_B10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "welfare_values",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "grid_deviations_never_improve_B1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "grid_deviations_never_improve_B10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p1_tree_reaches_A_from_IA_with_prob_at_least_quarter",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p1_tree_reaches_B_from_IB_with_prob_at_least_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p1_tree_law_on_L_is_three_eighths_five_eighths",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p1_on_L_stops_within_four_moves",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scripted_orders_from_IA_end_at_A",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scripted_orders_from_IB_end_at_B",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_closure_keeps_profile_A",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_closure_keeps_profile_B",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_entry_probabilities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "path_points_are_equilibria",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "triangle_factor_areas",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "measure_formulas",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_endowment_bounds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "downward_truncation_valid_B1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "downward_truncation_valid_B10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "global_ranking_weights_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "weighted_potential_edge_symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "weighted_potential_ascent_and_finite_alphabet",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "simulated_frequencies_exceed_proved_bounds_B1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "simulated_frequencies_exceed_proved_bounds_B10",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "cap_step",
+      "note": "input_param: grid denominator for neighbor proposals",
+      "raw": "20"
+    },
+    {
+      "key": "inits_per_event",
+      "note": "input_param: sampled initial profiles per event and B",
+      "raw": "40"
+    },
+    {
+      "key": "mc_runs_B1",
+      "note": "input_param: simulated P1 runs at this endowment",
+      "raw": "150000"
+    },
+    {
+      "key": "mc_runs_B10",
+      "note": "input_param: simulated P1 runs at this endowment",
+      "raw": "60000"
+    },
+    {
+      "key": "pot_inits_per_B",
+      "note": "input_param: unconstrained feasible starts per B for weighted-potential check",
+      "raw": "100"
+    },
+    {
+      "key": "u_grid_step",
+      "note": "input_param: grid denominator for the utility checks",
+      "raw": "200"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "br_cap_values": {
+      "auxiliary": false,
+      "key": "br_cap_values",
+      "note": "neighbor proposal values per coordinate",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "br_cases": {
+      "auxiliary": false,
+      "key": "br_cases",
+      "note": "(player, proposal pair) cases comparing the closed form",
+      "ratio": null,
+      "raw": "1587",
+      "tex": "1587",
+      "word": "one thousand five hundred eighty-seven"
+    },
+    "cap_step": {
+      "auxiliary": false,
+      "key": "cap_step",
+      "note": "input_param: grid denominator for neighbor proposals",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "inits_per_event": {
+      "auxiliary": false,
+      "key": "inits_per_event",
+      "note": "input_param: sampled initial profiles per event and B",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "lb_A_B1": {
+      "auxiliary": false,
+      "key": "lb_A_B1",
+      "note": "proved P1 lower bound for the atom at SW(A)",
+      "ratio": null,
+      "raw": "1/640",
+      "tex": "\\tfrac{1}{640}",
+      "word": null
+    },
+    "lb_A_B10": {
+      "auxiliary": false,
+      "key": "lb_A_B10",
+      "note": "proved P1 lower bound for the atom at SW(A)",
+      "ratio": null,
+      "raw": "437/32000",
+      "tex": "\\tfrac{437}{32000}",
+      "word": null
+    },
+    "lb_A_pct_B1": {
+      "auxiliary": false,
+      "key": "lb_A_pct_B1",
+      "note": "P1 lower bound for the atom at SW(A), in percent, truncated downward to three decimal places",
+      "ratio": null,
+      "raw": "39/250",
+      "tex": "0.156",
+      "word": null
+    },
+    "lb_A_pct_B10": {
+      "auxiliary": false,
+      "key": "lb_A_pct_B10",
+      "note": "P1 lower bound for the atom at SW(A), in percent, truncated downward to three decimal places",
+      "ratio": null,
+      "raw": "273/200",
+      "tex": "1.365",
+      "word": null
+    },
+    "lb_B_B1": {
+      "auxiliary": false,
+      "key": "lb_B_B1",
+      "note": "proved P1 lower bound for the atom at SW(B*)",
+      "ratio": null,
+      "raw": "384/390625",
+      "tex": "\\tfrac{384}{390625}",
+      "word": null
+    },
+    "lb_B_B10": {
+      "auxiliary": false,
+      "key": "lb_B_B10",
+      "note": "proved P1 lower bound for the atom at SW(B*)",
+      "ratio": null,
+      "raw": "70656/9765625",
+      "tex": "\\tfrac{70656}{9765625}",
+      "word": null
+    },
+    "lb_B_pct_B1": {
+      "auxiliary": false,
+      "key": "lb_B_pct_B1",
+      "note": "P1 lower bound for the atom at SW(B*), in percent, truncated downward to three decimal places",
+      "ratio": null,
+      "raw": "49/500",
+      "tex": "0.098",
+      "word": null
+    },
+    "lb_B_pct_B10": {
+      "auxiliary": false,
+      "key": "lb_B_pct_B10",
+      "note": "P1 lower bound for the atom at SW(B*), in percent, truncated downward to three decimal places",
+      "ratio": null,
+      "raw": "723/1000",
+      "tex": "0.723",
+      "word": null
+    },
+    "max_tau_on_L": {
+      "auxiliary": false,
+      "key": "max_tau_on_L",
+      "note": "longest P1 run observed from sampled profiles of L",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "mc_freq_A_B1": {
+      "auxiliary": false,
+      "key": "mc_freq_A_B1",
+      "note": "observed frequency of profile A in percent",
+      "ratio": null,
+      "raw": "0.22933333333333333",
+      "tex": "0.23",
+      "word": null
+    },
+    "mc_freq_A_B10": {
+      "auxiliary": false,
+      "key": "mc_freq_A_B10",
+      "note": "observed frequency of profile A in percent",
+      "ratio": null,
+      "raw": "2.013333333333333",
+      "tex": "2.01",
+      "word": null
+    },
+    "mc_freq_B_B1": {
+      "auxiliary": false,
+      "key": "mc_freq_B_B1",
+      "note": "observed frequency of profile B* in percent",
+      "ratio": null,
+      "raw": "1.0273333333333334",
+      "tex": "1.03",
+      "word": null
+    },
+    "mc_freq_B_B10": {
+      "auxiliary": false,
+      "key": "mc_freq_B_B10",
+      "note": "observed frequency of profile B* in percent",
+      "ratio": null,
+      "raw": "6.516666666666667",
+      "tex": "6.52",
+      "word": null
+    },
+    "mc_hits_A_B1": {
+      "auxiliary": false,
+      "key": "mc_hits_A_B1",
+      "note": "simulated runs ending at profile A",
+      "ratio": null,
+      "raw": "344",
+      "tex": "344",
+      "word": "three hundred forty-four"
+    },
+    "mc_hits_A_B10": {
+      "auxiliary": false,
+      "key": "mc_hits_A_B10",
+      "note": "simulated runs ending at profile A",
+      "ratio": null,
+      "raw": "1208",
+      "tex": "1208",
+      "word": "one thousand two hundred eight"
+    },
+    "mc_hits_B_B1": {
+      "auxiliary": false,
+      "key": "mc_hits_B_B1",
+      "note": "simulated runs ending at profile B*",
+      "ratio": null,
+      "raw": "1541",
+      "tex": "1541",
+      "word": "one thousand five hundred forty-one"
+    },
+    "mc_hits_B_B10": {
+      "auxiliary": false,
+      "key": "mc_hits_B_B10",
+      "note": "simulated runs ending at profile B*",
+      "ratio": null,
+      "raw": "3910",
+      "tex": "3910",
+      "word": "three thousand nine hundred ten"
+    },
+    "mc_runs_B1": {
+      "auxiliary": false,
+      "key": "mc_runs_B1",
+      "note": "input_param: simulated P1 runs at this endowment",
+      "ratio": null,
+      "raw": "150000",
+      "tex": "150{,}000",
+      "word": "one hundred fifty thousand"
+    },
+    "mc_runs_B10": {
+      "auxiliary": false,
+      "key": "mc_runs_B10",
+      "note": "input_param: simulated P1 runs at this endowment",
+      "ratio": null,
+      "raw": "60000",
+      "tex": "60{,}000",
+      "word": "sixty thousand"
+    },
+    "min_pA_on_IA": {
+      "auxiliary": false,
+      "key": "min_pA_on_IA",
+      "note": "smallest exact P1 probability of A over sampled I_A",
+      "ratio": null,
+      "raw": "1/4",
+      "tex": "\\tfrac{1}{4}",
+      "word": null
+    },
+    "min_pB_on_IB": {
+      "auxiliary": false,
+      "key": "min_pB_on_IB",
+      "note": "smallest exact P1 probability of B* over sampled I_B",
+      "ratio": null,
+      "raw": "13/24",
+      "tex": "\\tfrac{13}{24}",
+      "word": null
+    },
+    "mu_IA_B1": {
+      "auxiliary": false,
+      "key": "mu_IA_B1",
+      "note": "uniform mass of I_A at this endowment",
+      "ratio": null,
+      "raw": "1/160",
+      "tex": "\\tfrac{1}{160}",
+      "word": null
+    },
+    "mu_IA_B10": {
+      "auxiliary": false,
+      "key": "mu_IA_B10",
+      "note": "uniform mass of I_A at this endowment",
+      "ratio": null,
+      "raw": "437/8000",
+      "tex": "\\tfrac{437}{8000}",
+      "word": null
+    },
+    "mu_IB_B1": {
+      "auxiliary": false,
+      "key": "mu_IB_B1",
+      "note": "uniform mass of I_B at this endowment",
+      "ratio": null,
+      "raw": "1152/390625",
+      "tex": "\\tfrac{1152}{390625}",
+      "word": null
+    },
+    "mu_IB_B10": {
+      "auxiliary": false,
+      "key": "mu_IB_B10",
+      "note": "uniform mass of I_B at this endowment",
+      "ratio": null,
+      "raw": "211968/9765625",
+      "tex": "\\tfrac{211968}{9765625}",
+      "word": null
+    },
+    "mu_L_B1": {
+      "auxiliary": false,
+      "key": "mu_L_B1",
+      "note": "uniform mass of L at this endowment",
+      "ratio": null,
+      "raw": "1/25000",
+      "tex": "\\tfrac{1}{25000}",
+      "word": null
+    },
+    "mu_L_B10": {
+      "auxiliary": false,
+      "key": "mu_L_B10",
+      "note": "uniform mass of L at this endowment",
+      "ratio": null,
+      "raw": "437/1250000",
+      "tex": "\\tfrac{437}{1250000}",
+      "word": null
+    },
+    "p1_trees": {
+      "auxiliary": false,
+      "key": "p1_trees",
+      "note": "exact P1 trees expanded",
+      "ratio": null,
+      "raw": "240",
+      "tex": "240",
+      "word": "two hundred forty"
+    },
+    "p2_closures": {
+      "auxiliary": false,
+      "key": "p2_closures",
+      "note": "P2 reachable sets enumerated after the entry moves",
+      "ratio": null,
+      "raw": "120",
+      "tex": "120",
+      "word": "one hundred twenty"
+    },
+    "p2_lb_A_B1": {
+      "auxiliary": false,
+      "key": "p2_lb_A_B1",
+      "note": "proved P2 lower bound for the atom at SW(A)",
+      "ratio": null,
+      "raw": "1/10000",
+      "tex": "\\tfrac{1}{10000}",
+      "word": null
+    },
+    "p2_lb_A_B10": {
+      "auxiliary": false,
+      "key": "p2_lb_A_B10",
+      "note": "proved P2 lower bound for the atom at SW(A)",
+      "ratio": null,
+      "raw": "437/500000",
+      "tex": "\\tfrac{437}{500000}",
+      "word": null
+    },
+    "p2_lb_B_B1": {
+      "auxiliary": false,
+      "key": "p2_lb_B_B1",
+      "note": "proved P2 lower bound for the atom at SW(B*)",
+      "ratio": null,
+      "raw": "2304/9765625",
+      "tex": "\\tfrac{2304}{9765625}",
+      "word": null
+    },
+    "p2_lb_B_B10": {
+      "auxiliary": false,
+      "key": "p2_lb_B_B10",
+      "note": "proved P2 lower bound for the atom at SW(B*)",
+      "ratio": null,
+      "raw": "423936/244140625",
+      "tex": "\\tfrac{423936}{244140625}",
+      "word": null
+    },
+    "path_points": {
+      "auxiliary": false,
+      "key": "path_points",
+      "note": "points on connecting paths checked to be equilibria",
+      "ratio": null,
+      "raw": "500",
+      "tex": "500",
+      "word": "five hundred"
+    },
+    "pot_inits_per_B": {
+      "auxiliary": false,
+      "key": "pot_inits_per_B",
+      "note": "input_param: unconstrained feasible starts per B for weighted-potential check",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "pot_max_steps": {
+      "auxiliary": false,
+      "key": "pot_max_steps",
+      "note": "longest unconstrained P1 trajectory observed in potential check",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "pot_runs": {
+      "auxiliary": false,
+      "key": "pot_runs",
+      "note": "unconstrained P1 trajectories checked for weighted potential ascent and finite-alphabet stopping",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "pot_steps_checked": {
+      "auxiliary": false,
+      "key": "pot_steps_checked",
+      "note": "total P1 moves checked for exact weighted-potential identity and 21-value alphabet closure",
+      "ratio": null,
+      "raw": "523",
+      "tex": "523",
+      "word": "five hundred twenty-three"
+    },
+    "sw_A": {
+      "auxiliary": false,
+      "key": "sw_A",
+      "note": "social welfare of profile A",
+      "ratio": null,
+      "raw": "1831/400",
+      "tex": "\\tfrac{1831}{400}",
+      "word": null
+    },
+    "sw_B": {
+      "auxiliary": false,
+      "key": "sw_B",
+      "note": "social welfare of profile B*",
+      "ratio": null,
+      "raw": "9/2",
+      "tex": "\\tfrac{9}{2}",
+      "word": null
+    },
+    "sw_gap": {
+      "auxiliary": false,
+      "key": "sw_gap",
+      "note": "welfare of A minus welfare of B*",
+      "ratio": null,
+      "raw": "31/400",
+      "tex": "\\tfrac{31}{400}",
+      "word": null
+    },
+    "tau_inits": {
+      "auxiliary": false,
+      "key": "tau_inits",
+      "note": "profiles of L in the stopping check",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "u_grid_points": {
+      "auxiliary": false,
+      "key": "u_grid_points",
+      "note": "grid points of [0, 3] in the utility checks",
+      "ratio": null,
+      "raw": "601",
+      "tex": "601",
+      "word": "six hundred one"
+    },
+    "u_grid_step": {
+      "auxiliary": false,
+      "key": "u_grid_step",
+      "note": "input_param: grid denominator for the utility checks",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    }
+  }
+}
