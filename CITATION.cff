@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "A Connected Nash-Equilibrium Set Does Not Force Unimodal Best-Response Limit Welfare (Resource Allocation Game on Social Networks)"
+title: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
