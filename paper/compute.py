@@ -3,10 +3,9 @@
 Game: path 1-2-3-4-5, endowments (B, 1, 1, 1, B), common utility
 u(x) = 2x - x^2/2 on [0, 1] and x + 1/2 beyond, weights W below.
 
-Every check uses exact rational arithmetic.  Best responses in the dynamics
-are computed by brute-force enumeration of active sets, independently of the
-closed form proved in the paper, and the two are compared on a grid.  The
-lattice simulation at the end runs on integers with fixed seeds; it reports
+The rational tree and trajectory checks enumerate active sets independently
+of the closed form. A grid check compares the two methods. The fixed-seed
+lattice simulation uses the closed form with integer arithmetic. It reports
 observed frequencies and only confirms that they sit above the proved lower
 bounds.  No file is read and no network is used.
 """
@@ -45,7 +44,7 @@ N_P2 = 15  # input_param: sampled initial profiles per event for P2
 N_PATH = 25  # input_param: sampled equilibria per B for the path check
 N_POT = 100  # input_param: sampled feasible profiles per B for potential check
 SEED = 20261218  # input_param: seed of the rational sampler
-DEN = 1000  # input_param: denominator of sampled rational coordinates
+DEN = 1000  # input_param: denominator of k/DEN before scaling to the sampling interval
 U_STEP = 200  # input_param: grid denominator for the utility checks
 CAP_STEP = 20  # input_param: grid denominator for neighbor proposals
 LATTICE = 10**6  # input_param: lattice denominator of the simulation
@@ -721,7 +720,7 @@ def main():
            'potential ascent and finite-alphabet stopping')
     e.emit('pot_steps_checked', pot_steps,
            note='total P1 moves checked for exact weighted-potential identity '
-           'and 21-value alphabet closure')
+           'and closure in an alphabet of at most 21 values')
     e.emit('pot_max_steps', pot_max_steps,
            note='longest unconstrained P1 trajectory observed in potential '
            'check')

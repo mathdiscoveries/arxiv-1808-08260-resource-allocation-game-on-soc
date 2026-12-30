@@ -8,20 +8,18 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/figures/make_figures.py` | Draw the hero graphic and the proof-architecture figure. | Section 11 | 2 s |
 | `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 
-## What rests on a program
-
-The paper's list of its claims ties no statement to a program.
-
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+The timed runs used Python 3.11.2.
 The Python import scan found matplotlib.
 
-These files belong to the edition 2026-12-25-v5 of the paper.
+These files belong to the edition 2026-12-30-v6 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `a0f7e3a9dc2e98439eef6febc39bff5cae7d2070dfeb6efa61526f8680996a18`; of this copy: `e4faefbfcc8875586ce66f926d1ec66d6396b1ff0b8de8da46261132b02db6b0`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `133c7151537680eeb8d30af26da3f71a0382ea9f4f996e914bb9a0a0e911003d`; of this copy: `5e8554d69b1c5e89e9dad2256435482074f86d62e093ee9386cbd3e0c597cc12`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.

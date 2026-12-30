@@ -1,7 +1,7 @@
 """Draw the hero graphic and the proof-architecture figure.
 
-Both figures are schematic. Coordinates are in inches on one full-figure
-axes, so every label is placed at its printed size (8 pt or larger).
+Both figures are schematic. Label sizes start at 7.5 pt on the original
+canvas. Printed sizes depend on the inclusion scale.
 """
 
 # Standard Library

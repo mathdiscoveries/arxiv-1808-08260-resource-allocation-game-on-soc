@@ -558,7 +558,7 @@
     "pot_steps_checked": {
       "auxiliary": false,
       "key": "pot_steps_checked",
-      "note": "total P1 moves checked for exact weighted-potential identity and 21-value alphabet closure",
+      "note": "total P1 moves checked for exact weighted-potential identity and closure in an alphabet of at most 21 values",
       "ratio": null,
       "raw": "523",
       "tex": "523",
