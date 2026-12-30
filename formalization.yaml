@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
+  name: "Connected equilibria, non-unimodal BR welfare law"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 5 main theorems (C3-C7) and 3 supporting propositions (C0-C2) -- 8 of 8 compared declarations -- unconditionally (zero sorry in the proved library, zero native_decide, standard axioms only). Refuting the implication reading of Lee, Livanos, Mehta, and Sundaram (arXiv:1808.08260v1, Section 5) inside their model class, we construct for every B >= 1 a 5-player path resource allocation game G_B whose Nash-equilibrium set is path-connected, while pessimistic sequential best-response dynamics under Protocol P1 (uniform among non-best-responding players) or P2 (uniform among all players) from any full-support initial law yield atoms at two distinct social-welfare values 1831/400 and 9/2 for every measurable extension agreeing with limit welfare where it exists, violating Khinchin unimodality and producing two-peak histograms in all sufficiently fine partitions. Under Protocol P1 at B = 1 with uniform initial proposals, the proved atom lower bounds are 1/640 and 384/390625, and on an open set L the exact P1 terminal law is {A: 3/8, B*: 5/8}. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1808-08260-resource-allocation-game-on-soc"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["91A43", "91A10", "91A26"]
 
 sources:
-  - title: "Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path"
+  - title: "Connected equilibria, non-unimodal BR welfare law"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25498010"
@@ -89,7 +89,7 @@ alignment:
   namespace: "ResourceAllocGame"
   theorems:
     - name: "game_wellPosed_and_bestResponse_char"
-      informal: "Claim C0: well-posedness of utility u, unique realized-vector best response x^i(f) = pessimisticMove i f, best-response characterization, exact uniform Fin 60 mover selection, and full-support uniform initial law."
+      informal: "Claim C0: well-posedness of utility u, unique realized-vector maximizer x^i(f) (player i's proposal block in the updated profile pessimisticMove i f), best-response characterization, exact uniform Fin 60 mover selection, and full-support uniform initial law."
     - name: "nashEquilibria_isPathConnected"
       informal: "Claim C1: for every B >= 1, the Nash-equilibrium set NE of G_B is path-connected in the Euclidean topology."
     - name: "two_equilibria_distinct_welfare"

@@ -1,4 +1,4 @@
-# Connected Nash Equilibria Without Unimodal Limit Welfare: A Five-Player Resource Allocation Game on a Path
+# Connected equilibria, non-unimodal BR welfare law
 
 Pure-kernel Lean 4.35 + Mathlib formalization proving all **5 main theorems** (`C3`--`C7`) and **3 supporting propositions** (`C0`--`C2`)---**8 of 8** compared declarations in `comparator.json`---unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the 8 Palomar Comparator `sorry` placeholders).
 
@@ -10,7 +10,7 @@ For every real endowment $B \ge 1$, the explicit 5-player path game $G_B$ on $1 
 
 ### Supporting Propositions (`C0`--`C2`)
 
-1. **`game_wellPosed_and_bestResponse_char` (C0)** — Utility properties of $u$, existence and uniqueness of the realized-vector maximizer $x^i(f) = \text{pessimisticMove } i\, f$, best-response characterization, exact uniform mover selection under Protocol P1 (`Fin 60`), and full-support probability law $\mu_{\mathrm{unif}}$.
+1. **`game_wellPosed_and_bestResponse_char` (C0)** — Utility properties of $u$, existence and uniqueness of the realized-vector maximizer $x^i(f)$ (player $i$'s proposal block in the updated profile `pessimisticMove i f`), best-response characterization, exact uniform mover selection under Protocol P1 (`Fin 60`), and full-support probability law $\mu_{\mathrm{unif}}$.
 2. **`nashEquilibria_isPathConnected` (C1)** — The Nash-equilibrium set $\operatorname{NE}$ of $G_B$ is path-connected in the Euclidean topology (specializing the general connectedness geometry of Lee et al., Lemma 21, Theorem 22, and Corollary 24, to $G_B$).
 3. **`two_equilibria_distinct_welfare` (C2)** — There exist Nash equilibria of $G_B$ realizing $A = (4/5, 1/5, 1/2, 1/2)$ and $B^* = (4/5, 1/5, 3/5, 2/5)$ with welfares $\operatorname{SW}(A) = 1831/400$ and $\operatorname{SW}(B^*) = 9/2$, differing by $31/400$ (proved in `ResourceAllocGame/Equilibria.lean` using the matched proposal profiles `profileAFull` and `profileBFull` as proof witnesses).
 
@@ -48,4 +48,4 @@ lake build ResourceAllocGame Solution ResourceAllocGame.Verify ResourceAllocGame
 ```
 Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
